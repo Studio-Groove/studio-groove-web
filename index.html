@@ -1015,6 +1015,8 @@
     <script>
         // Número usado APENAS no redirecionamento interno dos botões (não é exibido no site)
         const WHATSAPP_NUMBER = "5511973247616";
+        // Produto principal exibido no topo quando não houver promoção ativa nem parâmetro na URL
+        const DEFAULT_FEATURED_ID = "aura-x";
         const XMAS_DEADLINE = new Date("2026-12-25T23:59:59-03:00").getTime();
 
         const CATEGORIES = [
@@ -1169,7 +1171,7 @@
                 type: "flp",
                 isLocked: false,
                 category: "FLP & WAV Stems (Hertz Cartel)",
-                title: "Projeto FL Studio Tech House Drop (Estilo Toolroom)",
+                title: "Projeto FL Studio Tech House Drop (Estilo Toolroom) [HZCT001]",
                 price: "R$ 47,00",
                 imageUrl: "assets/img/HZCT001.png",
                 headline: "Projeto aberto no FL Studio na linha enérgica e marcante inspirada na Toolroom.",
@@ -1189,7 +1191,7 @@
                 type: "flp",
                 isLocked: false,
                 category: "FLP & WAV Stems (Hertz Cartel)",
-                title: "Projeto FL Studio Tech House Drop (Catch & Release)",
+                title: "Projeto FL Studio Tech House Drop (Catch & Release) [HZCT002]",
                 price: "R$ 47,00",
                 imageUrl: "assets/img/HZCT002.png",
                 headline: "Projeto estruturado na energia contagiante da gravadora Catch & Release (Fisher).",
@@ -1209,7 +1211,7 @@
                 type: "flp",
                 isLocked: false,
                 category: "FLP & WAV Stems (Hertz Cartel)",
-                title: "Projeto FL Studio Tech House Drop (Estilo Cloonee)",
+                title: "Projeto FL Studio Tech House Drop (Estilo Cloonee) [HZCT003]",
                 price: "R$ 47,00",
                 imageUrl: "assets/img/HZCT003.png",
                 headline: "Abra no seu FL Studio o projeto completo no peso e groove característico da Solid Grooves / Cloonee.",
@@ -1242,6 +1244,26 @@
                 ],
                 keywords: ["hzct", "hzct005", "flp", "hertz cartel"],
                 hotmartUrl: "https://go.hotmart.com/W107688253B"
+            },
+            {
+                id: "HZCT008",
+                group: "flp",
+                type: "flp",
+                isLocked: false,
+                category: "FLP & WAV Stems (Hertz Cartel)",
+                title: "Projeto FL Studio Tech House Drop [HZCT008]",
+                price: "R$ 47,00",
+                imageUrl: "assets/img/HZCT008.png",
+                headline: "Projeto de Tech House pronto para análise, engenharia reversa e estudo de mixagem.",
+                fullDesc: "Sessão completa em FL Studio com arranjo de pista, processamento de bateria, sintetizadores e WAV Stems separados.",
+                benefits: [
+                    "Projeto `.flp` completo e pronto para estudo",
+                    "Stems de áudio WAV 24-bit inclusos",
+                    "Processamento e roteamento de canal abertos",
+                    "Selo internacional Hertz Cartel com assinatura HZ"
+                ],
+                keywords: ["hzct", "hzct008", "flp", "hertz cartel"],
+                hotmartUrl: "https://go.hotmart.com/F108579400W"
             },
             {
                 id: "HZCT004",
@@ -1298,25 +1320,6 @@
                     "Selo internacional Hertz Cartel com assinatura HZ"
                 ],
                 keywords: ["hzct", "hzct007", "flp", "hertz cartel"],
-                hotmartUrl: "https://youtube.com/@studiogroove?si=-yO36LT6euIEtxvr"
-            },
-            {
-                id: "HZCT008",
-                group: "flp",
-                type: "flp",
-                isLocked: true,
-                category: "Lançamento em Breve (Hertz Cartel)",
-                title: "Projeto FL Studio Tech House Drop [HZCT008]",
-                price: "EM BREVE",
-                imageUrl: "assets/img/HZCT008.png",
-                headline: "Este projeto da linha internacional Hertz Cartel está em processo de importação e validação para o Brasil.",
-                fullDesc: "Ativo vendido originalmente no catálogo internacional (Gumroad). Estamos preparando o lançamento oficial do checkout no Brasil. Fique atento às próximas lives no Studio Groove!",
-                benefits: [
-                    "Aguardando liberação de checkout na Hotmart Brasil",
-                    "Sessão completa de FL Studio + Stems WAV em 24-bit",
-                    "Selo internacional Hertz Cartel com assinatura HZ"
-                ],
-                keywords: ["hzct", "hzct008", "flp", "hertz cartel"],
                 hotmartUrl: "https://youtube.com/@studiogroove?si=-yO36LT6euIEtxvr"
             }
         ];
@@ -1387,7 +1390,7 @@
 
         const ALL_VIEW_IDS = ["store-view", "mentoria-view", "mixmaster-view", "ghost-view"];
 
-        let currentFeaturedId = products[0].id;
+        let currentFeaturedId = DEFAULT_FEATURED_ID;
         let activeCategory = "all";
         let lastXmasActive = Date.now() < XMAS_DEADLINE;
         let playingProductId = null;
@@ -1761,7 +1764,11 @@
             const servParam = urlParams.get('serv');
             const searchParam = urlParams.get('search');
 
-            let featuredProduct = products[0];
+            // Prioridade do topo: parâmetro na URL > promoção ativa > produto padrão (aura-x)
+            const activePromoProduct = products.find(p => !p.isLocked && isXmasActive(p));
+            const defaultProduct = products.find(p => p.id === DEFAULT_FEATURED_ID) || products[0];
+            let featuredProduct = activePromoProduct || defaultProduct;
+
             if (flpParam) {
                 const target = normalizeText(flpParam);
                 const found = products.find(p => p.type === 'flp' && normalizeText(p.id) === target);
@@ -2061,6 +2068,10 @@
             document.getElementById('modal-box').className = isXmas
                 ? "bg-[#120B0D] w-full max-w-2xl rounded-3xl border border-amber-500/50 p-6 lg:p-8 relative space-y-6 max-h-[90vh] overflow-y-auto shadow-2xl"
                 : "bg-[#0D0E15] w-full max-w-2xl rounded-3xl border border-[#FF6600]/40 p-6 lg:p-8 relative space-y-6 max-h-[90vh] overflow-y-auto shadow-2xl";
+
+            const serviceIconBox = document.getElementById('modal-service-icon');
+            serviceIconBox.classList.add('hidden');
+            serviceIconBox.classList.remove('flex');
 
             const modalImg = document.getElementById('modal-image');
             modalImg.alt = product.title;

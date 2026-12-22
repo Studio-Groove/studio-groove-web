@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Studio Groove | FL Studio & Tech House Assets</title>
+    <title>Studio Groove | FL Studio, Tech House Assets &amp; Serviços 1-a-1</title>
 
     <!-- OPEN GRAPH (PRÉ-VISUALIZAÇÃO NO WHATSAPP / REDES SOCIAIS) -->
-    <meta name="title" content="Studio Groove | Ativos Profissionais para FL Studio">
-    <meta property="og:title" content="Studio Groove | Aura X (25% OFF de Natal) & FL Studio Assets">
-    <meta property="og:description" content="Projetos FL Studio abertos, Samples de alto impacto, Plugins e Presets validados em pista. Oferta de Natal no Aura X até 25/12 às 23h59.">
+    <meta name="title" content="Studio Groove | Ativos Profissionais para FL Studio &amp; Serviços 1-a-1">
+    <meta property="og:title" content="Studio Groove | Aura X (25% OFF de Natal), Assets &amp; Serviços 1-a-1">
+    <meta property="og:description" content="Plugins, Sample Packs, FLPs abertos, Mentoria 1-a-1 (~2h30), Mixagem &amp; Masterização e Ghost Producer para Tech House, House e Deep Tech.">
     <meta property="og:image" content="https://studio-groove.vercel.app/assets/img/AURA-X_capa.jpg">
     <meta property="og:url" content="https://studio-groove.vercel.app/">
     <meta property="og:type" content="website">
@@ -25,6 +25,10 @@
             --fl-green: #00FF66;
             --daw-bg: #07080B;
             --rack-surface: #0E1017;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
@@ -47,7 +51,6 @@
             transition: border-color 0.3s ease, box-shadow 0.3s ease;
         }
 
-        /* DECÓR DE NATAL EXCLUSIVO DO AURA X */
         .glass-hero-christmas {
             border-color: rgba(245, 158, 11, 0.55) !important;
             box-shadow:
@@ -166,6 +169,32 @@
             transform: translateY(-3px);
         }
 
+        .service-card {
+            background: linear-gradient(165deg, rgba(16, 19, 28, 0.94) 0%, rgba(9, 10, 15, 0.96) 100%);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card-cyan:hover {
+            border-color: rgba(34, 211, 238, 0.55);
+            box-shadow: 0 18px 42px -14px rgba(6, 182, 212, 0.28);
+        }
+
+        .service-card-green:hover {
+            border-color: rgba(0, 255, 102, 0.5);
+            box-shadow: 0 18px 42px -14px rgba(0, 255, 102, 0.22);
+        }
+
+        .service-card-orange:hover {
+            border-color: rgba(255, 102, 0, 0.55);
+            box-shadow: 0 18px 42px -14px rgba(255, 102, 0, 0.28);
+        }
+
         .btn-fl-primary {
             background: linear-gradient(135deg, #FF6600 0%, #E05300 100%);
             color: #FFFFFF;
@@ -180,6 +209,51 @@
             box-shadow: 0 0 40px rgba(255, 102, 0, 0.7);
             transform: scale(1.02);
             background: linear-gradient(135deg, #FF771A 0%, #F05A00 100%);
+        }
+
+        .btn-service-cyan {
+            background: linear-gradient(135deg, #06B6D4 0%, #0284C7 100%);
+            color: #FFFFFF;
+            font-weight: 800;
+            letter-spacing: 0.03em;
+            box-shadow: 0 0 22px rgba(6, 182, 212, 0.3);
+            transition: all 0.25s ease;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+        }
+
+        .btn-service-cyan:hover {
+            box-shadow: 0 0 34px rgba(34, 211, 238, 0.5);
+            transform: scale(1.02);
+        }
+
+        .btn-service-green {
+            background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+            color: #FFFFFF;
+            font-weight: 800;
+            letter-spacing: 0.03em;
+            box-shadow: 0 0 22px rgba(16, 185, 129, 0.3);
+            transition: all 0.25s ease;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+        }
+
+        .btn-service-green:hover {
+            box-shadow: 0 0 34px rgba(0, 255, 102, 0.42);
+            transform: scale(1.02);
+        }
+
+        .btn-whatsapp-cta {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: #06130B;
+            font-weight: 900;
+            letter-spacing: 0.02em;
+            box-shadow: 0 0 32px rgba(37, 211, 102, 0.35);
+            transition: all 0.25s ease;
+            border: 1px solid rgba(255, 255, 255, 0.28);
+        }
+
+        .btn-whatsapp-cta:hover {
+            box-shadow: 0 0 46px rgba(37, 211, 102, 0.58);
+            transform: scale(1.02);
         }
 
         .filter-chip {
@@ -200,6 +274,12 @@
             border: 1px solid rgba(255, 102, 0, 0.55);
         }
 
+        .mentoria-hero-panel {
+            background: linear-gradient(155deg, rgba(8, 22, 30, 0.96) 0%, rgba(10, 12, 18, 0.98) 55%, rgba(7, 8, 11, 0.98) 100%);
+            border: 1px solid rgba(34, 211, 238, 0.35);
+            box-shadow: 0 0 70px -20px rgba(6, 182, 212, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+        }
+
         @keyframes waveform { 0%, 100% { height: 4px; } 50% { height: 26px; } }
         .wave-bar { animation: waveform 1.1s infinite ease-in-out; }
         .wave-bar:nth-child(1) { animation-delay: 0.0s; }
@@ -211,29 +291,39 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-[#FF6600] selection:text-white">
 
-    <!-- ÁUDIO GLOBAL (EVITA DOIS DEMOS TOCANDO AO MESMO TEMPO) -->
+    <!-- ÁUDIO GLOBAL -->
     <audio id="global-audio" preload="none"></audio>
 
     <!-- HEADER -->
-    <header class="sticky top-0 z-50 bg-[#07080B]/95 backdrop-blur-md border-b border-zinc-800/80 px-4 lg:px-12 py-3 flex items-center justify-between">
-        <div class="flex items-center space-x-3">
-            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#FF6600] via-amber-500 to-[#00FF66] p-[1px] shadow-lg shadow-[#FF6600]/20">
+    <header class="sticky top-0 z-50 bg-[#07080B]/95 backdrop-blur-md border-b border-zinc-800/80 px-4 lg:px-12 py-3 flex items-center justify-between gap-3">
+        <button type="button" onclick="showStoreView()" class="flex items-center space-x-3 text-left cursor-pointer group">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#FF6600] via-amber-500 to-[#00FF66] p-[1px] shadow-lg shadow-[#FF6600]/20 shrink-0">
                 <div class="w-full h-full bg-[#0E1017] rounded-[11px] flex items-center justify-center text-[#FF6600] font-extrabold font-mono text-sm">
                     SG
                 </div>
             </div>
             <div>
-                <span class="font-black tracking-wider text-white uppercase text-sm flex items-center gap-1.5">
+                <span class="font-black tracking-wider text-white uppercase text-sm flex items-center gap-1.5 group-hover:text-[#FF6600] transition-colors">
                     STUDIO GROOVE <span class="text-[9px] bg-[#FF6600]/20 text-[#FF6600] px-1.5 py-0.5 rounded border border-[#FF6600]/30 font-mono">DAW V3</span>
                 </span>
                 <span class="text-[10px] text-zinc-400 font-mono tracking-widest uppercase flex items-center gap-1.5">
                     <span class="w-1.5 h-1.5 rounded-full bg-[#00FF66] animate-pulse"></span> FL Studio &amp; Tech House Assets
                 </span>
             </div>
-        </div>
+        </button>
 
-        <div class="flex items-center space-x-4">
-            <div class="hidden md:flex items-center space-x-1 bg-[#0E1017] px-3.5 py-1.5 rounded-lg border border-zinc-800/90 shadow-inner">
+        <nav class="flex items-center space-x-2.5 sm:space-x-3">
+            <button type="button" onclick="showStoreView('produtos-grid')" class="hidden sm:inline-flex items-center gap-1.5 text-[11px] font-mono text-zinc-300 hover:text-white bg-[#0E1017] hover:bg-zinc-900 px-3 py-1.5 rounded-full border border-zinc-800 transition-colors cursor-pointer">
+                <i class="fa-solid fa-layer-group text-[#FF6600]"></i> Catálogo
+            </button>
+            <button type="button" onclick="showStoreView('servicos-exclusivos')" class="hidden sm:inline-flex items-center gap-1.5 text-[11px] font-mono text-zinc-300 hover:text-white bg-[#0E1017] hover:bg-zinc-900 px-3 py-1.5 rounded-full border border-zinc-800 transition-colors cursor-pointer">
+                <i class="fa-solid fa-sliders text-[#00FF66]"></i> Serviços
+            </button>
+            <button type="button" onclick="openMentoriaPage()" class="inline-flex items-center gap-1.5 text-[11px] font-mono font-bold text-cyan-300 hover:text-white bg-cyan-950/50 hover:bg-cyan-900/50 px-3.5 py-1.5 rounded-full border border-cyan-500/40 transition-colors cursor-pointer">
+                <i class="fa-solid fa-headset"></i> <span>Mentoria 1-a-1</span>
+            </button>
+
+            <div class="hidden lg:flex items-center space-x-1 bg-[#0E1017] px-3.5 py-1.5 rounded-lg border border-zinc-800/90 shadow-inner">
                 <div class="w-1 bg-[#00FF66] rounded-full wave-bar"></div>
                 <div class="w-1 bg-[#00FF66] rounded-full wave-bar"></div>
                 <div class="w-1 bg-[#00FF66] rounded-full wave-bar"></div>
@@ -242,14 +332,16 @@
                 <span class="text-[10px] font-mono text-zinc-400 ml-2.5 uppercase tracking-wider">DSP ENGINE 24-BIT</span>
             </div>
 
-            <span class="text-xs font-mono text-zinc-300 bg-[#0E1017] px-3.5 py-1.5 rounded-full border border-zinc-800 flex items-center gap-2">
+            <span class="hidden xl:flex text-xs font-mono text-zinc-300 bg-[#0E1017] px-3.5 py-1.5 rounded-full border border-zinc-800 items-center gap-2">
                 <i class="fa-solid fa-shield-halved text-[#00FF66]"></i> Checkout Seguro
             </span>
-        </div>
+        </nav>
     </header>
 
-    <!-- CONTAINER PRINCIPAL -->
-    <main class="flex-grow max-w-6xl w-full mx-auto px-4 lg:px-8 py-8 space-y-14">
+    <!-- ===================================================== -->
+    <!-- VISÃO 1: VITRINE PRINCIPAL                            -->
+    <!-- ===================================================== -->
+    <main id="store-view" class="flex-grow max-w-6xl w-full mx-auto px-4 lg:px-8 py-8 space-y-16">
 
         <!-- HERO DESTAQUE -->
         <section id="hero-landing" class="glass-hero rounded-3xl p-6 lg:p-10 relative overflow-hidden">
@@ -268,7 +360,6 @@
             <div id="hero-glow-2" class="absolute -left-10 -bottom-10 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
             <div class="space-y-8 relative z-10">
-                <!-- Faixa exclusiva de Natal -->
                 <div id="hero-xmas-banner" class="hidden flex-wrap items-center justify-between gap-3 bg-gradient-to-r from-red-950/90 via-[#1A0D10]/95 to-amber-950/80 border border-amber-500/40 rounded-2xl px-4 py-3 shadow-lg">
                     <div class="flex items-center gap-2.5 text-xs sm:text-sm font-mono font-bold text-amber-300">
                         <span class="text-base">🎄</span>
@@ -328,7 +419,7 @@
 
                                 <div id="hero-guarantee-row" class="flex items-center space-x-2 text-xs font-mono text-zinc-400">
                                     <i class="fa-solid fa-shield-halved text-[#00FF66]"></i>
-                                    <span>Garantia incondicional de 7 dias (Risco Zero pela Hotmart)</span>
+                                    <span>Garantia incondicional de 7 dias pela Hotmart</span>
                                 </div>
                             </div>
                         </div>
@@ -363,7 +454,7 @@
 
                             <div class="flex items-center justify-between text-[11px] font-mono text-zinc-400 px-2 pb-1">
                                 <span id="hero-format-label">FORMATO: 24-BIT WAV / FLP</span>
-                                <span class="text-[#00FF66]"><i class="fa-solid fa-check"></i> 100% ROYALTIES FREE</span>
+                                <span class="text-[#00FF66]"><i class="fa-solid fa-check"></i> ROYALTIES FREE</span>
                             </div>
                         </div>
                     </div>
@@ -372,7 +463,7 @@
         </section>
 
         <!-- CATÁLOGO & PESQUISA -->
-        <section id="produtos-grid" class="space-y-6">
+        <section id="produtos-grid" class="space-y-6 scroll-mt-24">
             <div class="flex flex-col gap-5 border-b border-zinc-800/80 pb-6">
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
                     <div>
@@ -400,12 +491,223 @@
             <div id="cards-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
         </section>
 
+        <!-- SEÇÃO DEDICADA: SERVIÇOS EXCLUSIVOS 1-A-1 -->
+        <section id="servicos-exclusivos" class="scroll-mt-24 rounded-3xl border border-zinc-800/90 bg-gradient-to-b from-[#0E1018]/90 via-[#0A0C12]/95 to-[#07080B] p-6 lg:p-10 relative overflow-hidden space-y-8">
+            <div class="absolute -top-24 left-1/4 w-96 h-96 bg-cyan-500/8 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-24 right-1/4 w-96 h-96 bg-[#FF6600]/8 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-zinc-800/80 pb-6">
+                <div class="space-y-2 max-w-2xl">
+                    <span class="inline-flex items-center gap-2 text-[11px] font-mono font-bold text-cyan-300 bg-cyan-950/50 border border-cyan-500/30 px-3 py-1 rounded-full uppercase tracking-wider">
+                        <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
+                        Atendimento Direto com Groovibe
+                    </span>
+                    <h2 class="text-2xl lg:text-3xl font-black text-white tracking-tight">
+                        Quer acelerar direto no seu projeto, sem depender de tentativa e erro?
+                    </h2>
+                    <p class="text-sm text-zinc-400 leading-relaxed">
+                        Serviços sob medida para produtores e DJs de Tech House, House e Deep Tech — agenda controlada para manter atenção total em cada faixa.
+                    </p>
+                </div>
+
+                <div class="flex items-center gap-2 text-[11px] font-mono text-zinc-300 bg-[#07080B]/80 border border-zinc-800 px-3.5 py-2 rounded-xl shrink-0">
+                    <i class="fa-brands fa-whatsapp text-[#25D366] text-sm"></i>
+                    <span>(11) 97324-7616 · Sob consulta</span>
+                </div>
+            </div>
+
+            <div id="services-container" class="relative z-10 grid grid-cols-1 lg:grid-cols-3 gap-6"></div>
+
+            <div class="relative z-10 flex flex-wrap items-center justify-between gap-3 pt-2 text-[11px] font-mono text-zinc-500 border-t border-zinc-800/60">
+                <span><i class="fa-solid fa-lock text-zinc-400 mr-1.5"></i> Confidencialidade total nos projetos de Ghost Producer</span>
+                <span><i class="fa-solid fa-sliders text-zinc-400 mr-1.5"></i> 2 a 3 revisões incluídas conforme o projeto</span>
+            </div>
+        </section>
+
     </main>
 
-    <!-- MODAL DE DETALHES -->
+    <!-- ===================================================== -->
+    <!-- VISÃO 2: LANDING PAGE DEDICADA — MENTORIA 1 A 1       -->
+    <!-- ===================================================== -->
+    <section id="mentoria-view" class="hidden flex-grow max-w-5xl w-full mx-auto px-4 lg:px-8 py-8 space-y-12">
+
+        <!-- BARRA SUPERIOR DE RETORNO -->
+        <div class="flex flex-wrap items-center justify-between gap-3">
+            <button type="button" onclick="showStoreView('servicos-exclusivos')" class="inline-flex items-center gap-2 text-xs font-mono font-bold text-zinc-300 hover:text-white bg-[#0E1017] hover:bg-zinc-900 border border-zinc-800 px-4 py-2.5 rounded-xl transition-colors cursor-pointer">
+                <i class="fa-solid fa-arrow-left text-cyan-400"></i>
+                <span>Voltar para a Vitrine</span>
+            </button>
+            <span class="text-[11px] font-mono text-cyan-300 bg-cyan-950/50 border border-cyan-500/30 px-3 py-1.5 rounded-full">
+                <i class="fa-solid fa-video mr-1.5"></i> Google Meet ou Microsoft Teams · ~2h30 ao vivo
+            </span>
+        </div>
+
+        <!-- HERO DA MENTORIA -->
+        <div class="mentoria-hero-panel rounded-3xl p-6 sm:p-10 lg:p-12 relative overflow-hidden space-y-8">
+            <div class="absolute -right-20 -top-20 w-96 h-96 bg-cyan-500/12 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -left-20 -bottom-20 w-80 h-80 bg-[#FF6600]/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 space-y-5 max-w-3xl">
+                <span class="inline-flex items-center gap-2 text-[11px] font-mono font-bold uppercase tracking-widest text-cyan-300 bg-cyan-500/10 border border-cyan-500/30 px-3.5 py-1.5 rounded-full">
+                    <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
+                    Mentoria Individual · Studio Groove
+                </span>
+
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-[1.1]">
+                    Pare de rodar em círculos na sua DAW. <span class="text-cyan-300">Abrimos o seu projeto ao vivo</span> e destravamos o que realmente trava o seu som.
+                </h1>
+
+                <p class="text-base sm:text-lg text-zinc-300 leading-relaxed">
+                    Esqueça aula genérica de YouTube. São cerca de <strong class="text-white">2h30 de sessão individual comigo</strong>, olhando a sua tela no <strong class="text-white">Google Meet ou Microsoft Teams</strong>, ajustando groove, low-end, arranjo e decisões de mix direto nas faixas que você está tentando finalizar.
+                </p>
+            </div>
+
+            <!-- RESUMO RÁPIDO EM 3 BLOCOS -->
+            <div class="relative z-10 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="bg-[#07080B]/75 border border-zinc-800/90 rounded-2xl p-4 space-y-1">
+                    <span class="text-[10px] font-mono uppercase tracking-wider text-zinc-500 block">Duração Média</span>
+                    <p class="text-xl font-mono font-black text-white">~2h30 ao vivo</p>
+                    <p class="text-xs text-zinc-400">Tempo real para abrir, ouvir, ajustar e explicar o porquê de cada decisão.</p>
+                </div>
+                <div class="bg-[#07080B]/75 border border-zinc-800/90 rounded-2xl p-4 space-y-1">
+                    <span class="text-[10px] font-mono uppercase tracking-wider text-zinc-500 block">Formato</span>
+                    <p class="text-xl font-mono font-black text-cyan-300">1 a 1 Online</p>
+                    <p class="text-xs text-zinc-400">Google Meet ou Microsoft Teams com compartilhamento de tela e áudio.</p>
+                </div>
+                <div class="bg-[#07080B]/75 border border-zinc-800/90 rounded-2xl p-4 space-y-1">
+                    <span class="text-[10px] font-mono uppercase tracking-wider text-zinc-500 block">Investimento Inicial</span>
+                    <p class="text-xl font-mono font-black text-[#00FF66]">R$ 400,00</p>
+                    <p class="text-xs text-zinc-400">Valor inicial para sessão avulsa sob disponibilidade de agenda.</p>
+                </div>
+            </div>
+
+            <div class="relative z-10 flex flex-col sm:flex-row sm:items-center gap-4 pt-2">
+                <a id="mentoria-cta-top" href="#" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-cta px-8 py-4 rounded-2xl inline-flex items-center justify-center gap-3 text-sm sm:text-base">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>QUERO AGENDAR MINHA MENTORIA NO WHATSAPP</span>
+                </a>
+                <span class="text-xs font-mono text-zinc-400">
+                    Resposta direta: <strong class="text-white">(11) 97324-7616</strong>
+                </span>
+            </div>
+        </div>
+
+        <!-- DOR / CONTRASTE -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="rounded-2xl border border-red-500/20 bg-[#120A0C]/80 p-6 space-y-4">
+                <span class="text-[11px] font-mono font-bold text-red-400 uppercase tracking-widest flex items-center gap-2">
+                    <i class="fa-solid fa-xmark"></i> Onde a maioria trava por meses
+                </span>
+                <ul class="space-y-3 text-sm text-zinc-300">
+                    <li class="flex items-start gap-2.5"><i class="fa-solid fa-minus text-red-400 mt-1 shrink-0"></i><span>Dezenas de loops de 8 compassos parados porque você não sabe se o groove realmente funciona na pista.</span></li>
+                    <li class="flex items-start gap-2.5"><i class="fa-solid fa-minus text-red-400 mt-1 shrink-0"></i><span>Empilhar plugin atrás de plugin tentando consertar um problema que começou na escolha do kick ou do baixo.</span></li>
+                    <li class="flex items-start gap-2.5"><i class="fa-solid fa-minus text-red-400 mt-1 shrink-0"></i><span>Ouvir a própria track num fone ou caixa diferente e sentir que perdeu peso, clareza e impacto.</span></li>
+                    <li class="flex items-start gap-2.5"><i class="fa-solid fa-minus text-red-400 mt-1 shrink-0"></i><span>Mandar demo no escuro sem entender por que ainda não bate com o padrão de House, Tech House ou Deep Tech.</span></li>
+                </ul>
+            </div>
+
+            <div class="rounded-2xl border border-cyan-500/25 bg-[#081217]/85 p-6 space-y-4">
+                <span class="text-[11px] font-mono font-bold text-cyan-300 uppercase tracking-widest flex items-center gap-2">
+                    <i class="fa-solid fa-check"></i> O que muda em 2h30 de direção prática
+                </span>
+                <ul class="space-y-3 text-sm text-zinc-200">
+                    <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-[#00FF66] mt-1 shrink-0"></i><span>Diagnóstico cirúrgico no seu projeto real — você vê exatamente o que cortar, o que ajustar e o que manter.</span></li>
+                    <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-[#00FF66] mt-1 shrink-0"></i><span>Critério de produtor de pista: relação kick + sub-bass, respiro do groove, transições e impacto do drop.</span></li>
+                    <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-[#00FF66] mt-1 shrink-0"></i><span>Menos achismo e mais velocidade para sair da ideia inicial e chegar em uma faixa pronta para tocar.</span></li>
+                    <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-[#00FF66] mt-1 shrink-0"></i><span>Plano claro do próximo passo para você continuar evoluindo sozinho depois da chamada.</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- COMO FUNCIONA EM 3 ETAPAS -->
+        <div class="rounded-3xl border border-zinc-800/80 bg-[#0B0D13]/90 p-6 sm:p-8 space-y-6">
+            <div class="space-y-1">
+                <span class="text-[11px] font-mono text-[#FF6600] uppercase tracking-widest font-bold">Roteiro Simples</span>
+                <h2 class="text-2xl font-black text-white">Como funciona do primeiro contato até o fim da sessão</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-[#07080B] border border-zinc-800/90 rounded-2xl p-5 space-y-2.5">
+                    <span class="text-xs font-mono font-black text-cyan-400">01 — ALINHAMENTO</span>
+                    <h3 class="text-base font-bold text-white">Você me chama no WhatsApp</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed">
+                        Me diz qual estilo você produz (Tech House, House, Deep Tech), o que está te travando e escolhemos o melhor dia e horário na agenda.
+                    </p>
+                </div>
+
+                <div class="bg-[#07080B] border border-zinc-800/90 rounded-2xl p-5 space-y-2.5">
+                    <span class="text-xs font-mono font-black text-cyan-400">02 — SESSÃO DE ~2H30</span>
+                    <h3 class="text-base font-bold text-white">Google Meet ou Teams ao vivo</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed">
+                        Abrimos o seu projeto e vamos direto nos pontos críticos: bateria, baixo, arranjo, timbres, mixagem e organização do fluxo de trabalho.
+                    </p>
+                </div>
+
+                <div class="bg-[#07080B] border border-zinc-800/90 rounded-2xl p-5 space-y-2.5">
+                    <span class="text-xs font-mono font-black text-cyan-400">03 — DIREÇÃO CLARA</span>
+                    <h3 class="text-base font-bold text-white">Você sai sabendo o que executar</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed">
+                        Sem teoria jogada no vento: você encerra a chamada com decisões aplicadas na prática e um norte objetivo para finalizar suas próximas tracks.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PARA QUEM É / NÃO É -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="rounded-2xl border border-zinc-800/90 bg-[#0E1017]/80 p-6 space-y-3">
+                <h3 class="text-base font-black text-white flex items-center gap-2">
+                    <i class="fa-solid fa-bullseye text-[#00FF66]"></i> É pra você se...
+                </h3>
+                <ul class="space-y-2 text-xs sm:text-sm text-zinc-300">
+                    <li>• Você já abre o FL Studio (ou Ableton) e quer encurtar meses de erro sozinho.</li>
+                    <li>• Produz Tech House, House ou Deep Tech e quer som com pressão de pista.</li>
+                    <li>• Prefere feedback honesto e prático direto na sua música em vez de curso parado.</li>
+                </ul>
+            </div>
+
+            <div class="rounded-2xl border border-zinc-800/90 bg-[#0E1017]/80 p-6 space-y-3">
+                <h3 class="text-base font-black text-white flex items-center gap-2">
+                    <i class="fa-solid fa-ban text-zinc-500"></i> Não é pra você se...
+                </h3>
+                <ul class="space-y-2 text-xs sm:text-sm text-zinc-400">
+                    <li>• Você procura fórmula mágica sem sentar para aplicar o que foi visto.</li>
+                    <li>• Quer que outra pessoa faça a faixa inteira no seu lugar (nesse caso, conheça o <button type="button" onclick="showStoreView('servicos-exclusivos')" class="text-[#FF6600] underline cursor-pointer">Ghost Producer</button>).</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CTA FINAL DA MINI PÁGINA -->
+        <div class="rounded-3xl border border-[#25D366]/35 bg-gradient-to-br from-[#071911] via-[#0A0F14] to-[#07080B] p-8 sm:p-10 text-center space-y-6">
+            <span class="inline-flex items-center gap-2 text-[11px] font-mono font-bold text-[#25D366] bg-[#25D366]/10 border border-[#25D366]/30 px-3.5 py-1.5 rounded-full uppercase">
+                <i class="fa-solid fa-clock"></i> Agenda semanal reduzida
+            </span>
+
+            <div class="space-y-2 max-w-2xl mx-auto">
+                <h2 class="text-2xl sm:text-4xl font-black text-white leading-tight">
+                    Pronto para destravar sua próxima track em uma sessão de ~2h30?
+                </h2>
+                <p class="text-sm sm:text-base text-zinc-300">
+                    Investimento inicial de <strong class="text-[#00FF66] font-mono">R$ 400,00</strong> · Chamada 1 a 1 via Google Meet ou Microsoft Teams. Me chama direto no WhatsApp que alinhamos seu objetivo e o melhor horário.
+                </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
+                <a id="mentoria-cta-bottom" href="#" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-cta w-full sm:w-auto px-8 py-4 rounded-2xl inline-flex items-center justify-center gap-3 text-sm sm:text-base">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>CHAMAR NO WHATSAPP AGORA (11 97324-7616)</span>
+                </a>
+                <button type="button" onclick="showStoreView('servicos-exclusivos')" class="w-full sm:w-auto px-6 py-4 rounded-2xl bg-zinc-900 hover:bg-zinc-800 text-zinc-200 border border-zinc-700 text-xs font-mono font-bold transition-colors cursor-pointer">
+                    ← VOLTAR PARA A VITRINE
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL DE DETALHES (PRODUTOS & OUTROS SERVIÇOS) -->
     <div id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" onclick="if(event.target === this) closeModal()" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md hidden">
         <div id="modal-box" class="bg-[#0D0E15] w-full max-w-2xl rounded-3xl border border-[#FF6600]/40 p-6 lg:p-8 relative space-y-6 max-h-[90vh] overflow-y-auto shadow-2xl">
-            <button onclick="closeModal()" aria-label="Fechar modal" class="absolute top-5 right-5 text-zinc-400 hover:text-white bg-zinc-800/80 hover:bg-zinc-700 w-10 h-10 rounded-full flex items-center justify-center transition-colors border border-zinc-700 z-10">
+            <button onclick="closeModal()" aria-label="Fechar modal" class="absolute top-5 right-5 text-zinc-400 hover:text-white bg-zinc-800/80 hover:bg-zinc-700 w-10 h-10 rounded-full flex items-center justify-center transition-colors border border-zinc-700 z-10 cursor-pointer">
                 <i class="fa-solid fa-xmark text-lg"></i>
             </button>
 
@@ -415,8 +717,9 @@
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 items-center">
-                <div class="sm:col-span-1 aspect-square rounded-xl overflow-hidden border border-zinc-800 relative bg-[#07080B]">
+                <div id="modal-visual-box" class="sm:col-span-1 aspect-square rounded-xl overflow-hidden border border-zinc-800 relative bg-[#07080B]">
                     <img id="modal-image" src="" alt="Capa" decoding="async" class="w-full h-full object-cover">
+                    <div id="modal-service-icon" class="hidden absolute inset-0 flex-col items-center justify-center gap-2 p-4 text-center"></div>
                     <div id="modal-image-fallback" class="img-fallback hidden absolute inset-0 flex-col items-center justify-center text-center p-3 text-zinc-500 font-mono text-[10px] bg-[#0A0C12]">
                         <i class="fa-solid fa-image text-xl mb-1 text-zinc-600"></i>
                         <span>Imagem indisponível</span>
@@ -451,7 +754,7 @@
                     <i class="fa-solid fa-shield-halved text-[#00FF66]"></i> 7 Dias de Garantia
                 </div>
                 <div class="flex items-center space-x-3 w-full sm:w-auto justify-end">
-                    <button onclick="closeModal()" class="px-5 py-3 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-zinc-300 text-xs font-mono transition-colors border border-zinc-800">
+                    <button onclick="closeModal()" class="px-5 py-3 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-zinc-300 text-xs font-mono transition-colors border border-zinc-800 cursor-pointer">
                         VOLTAR
                     </button>
                     <a id="modal-checkout-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-fl-primary px-6 py-3 rounded-xl text-xs transition-all flex items-center space-x-2">
@@ -466,10 +769,11 @@
     <!-- FOOTER -->
     <footer class="bg-[#050609] border-t border-zinc-800/80 py-8 px-6 text-center text-xs text-zinc-500 space-y-2 font-mono">
         <p>&copy; 2026 Studio Groove &amp; Hertz Cartel. Todos os direitos reservados.</p>
-        <p class="text-zinc-400">Tech House, House &amp; Minimal Deep Tech Production Assets.</p>
+        <p class="text-zinc-400">Tech House, House &amp; Minimal Deep Tech Production Assets &amp; Services.</p>
     </footer>
 
     <script>
+        const WHATSAPP_NUMBER = "5511973247616";
         const XMAS_DEADLINE = new Date("2026-12-25T23:59:59-03:00").getTime();
 
         const CATEGORIES = [
@@ -498,21 +802,43 @@
                 formatLabel: "FORMATO: PLUGIN + MIDI ENGINE",
                 imageUrl: "assets/img/AURA-X_capa.jpg",
                 headline: "Chega de perder 1 hora clicando nota no escuro. Escolha a escala, defina o DNA no Aura X, jogue direto no seu synth e gere hooks no tom em segundos.",
-                fullDesc: "O Aura X acelera a criação de melodias, basslines e hooks de Tech House e música eletrônica usando o motor Pythagoras na escala certa. Teste variações instantâneas no histórico de MIDI e arraste direto para o Piano Roll mantendo 100% do controle criativo.",
+                fullDesc: "O Aura X acelera a criação de melodias, basslines e hooks de Tech House e música eletrônica usando o motor Pythagoras na escala certa. Teste variações instantâneas no histórico de MIDI e arraste direto para o Piano Roll mantendo o controle criativo.",
                 benefits: [
-                    "Geração inteligente de melodias e hooks sempre na escala certa",
+                    "Geração inteligente de melodias e hooks na escala certa",
                     "DNA, estilos musicais e histórico de MIDI para testar ideias em segundos",
                     "Arraste direto pro Piano Roll (funciona com Vital, Serum e plugins nativos)",
                     "Acesso imediato com atualizações da versão atual"
                 ],
                 xmasBenefits: [
-                    "Geração inteligente de melodias e hooks sempre na escala certa",
+                    "Geração inteligente de melodias e hooks na escala certa",
                     "DNA, estilos musicais e histórico de MIDI para testar ideias em segundos",
                     "Arraste direto pro Piano Roll (funciona com Vital, Serum e plugins nativos)",
                     "Condição especial de Natal (25% OFF) válida até 25/12 às 23h59"
                 ],
                 keywords: ["aurax", "aura x", "melodia", "midi", "vst", "plugin", "pythagoras"],
                 hotmartUrl: "https://uxfpwl.s.gy/Aura-x"
+            },
+            {
+                id: "mad-bass",
+                group: "plugins",
+                type: "prod",
+                isLocked: false,
+                category: "Gerador de Basslines MIDI (Plugin)",
+                title: "MAD BASS — Gerador de Basslines MIDI",
+                price: "R$ 49,90",
+                specLabel: "MIDI / BASSLINE ENGINE",
+                formatLabel: "FORMATO: PLUGIN / MIDI GENERATOR",
+                imageUrl: "assets/img/MADBASS.jpg",
+                headline: "Gerador de basslines MIDI focado em Tech House para criar grooves marcantes e testar variações de baixo direto na sua DAW.",
+                fullDesc: "O Mad Bass acelera a criação de linhas de baixo de Tech House sem travar no Piano Roll. Gere variações de groove direto na escala certa e arraste para a sua DAW mantendo controle total do timbre.",
+                benefits: [
+                    "Geração rápida de basslines MIDI focadas em Tech House",
+                    "Variações de groove para destravar o baixo em segundos",
+                    "Workflow direto para arrastar e editar no Piano Roll",
+                    "Acesso imediato pela Hotmart"
+                ],
+                keywords: ["mad bass", "madbass", "bass", "baixo", "midi", "vst", "plugin", "tech house"],
+                hotmartUrl: "https://uxfpwl.s.gy/Madbass"
             },
             {
                 id: "destravando",
@@ -523,12 +849,12 @@
                 title: "Desafio Destravando Tracks",
                 price: "R$ 97,00",
                 imageUrl: "assets/img/destravando.jpg",
-                headline: "Sua pasta está cheia de projetos de 8 compassos? Aprenda o método cirúrgico em 4 fases para eliminar o bloqueio criativo e finalizar tracks em horas.",
-                fullDesc: "O Desafio Destravando Tracks entrega o passo a passo exato para conectar introduções, criar a tensão perfeita no break e entregar um drop estrondoso que prende a atenção da pista do início ao fim.",
+                headline: "Sua pasta está cheia de projetos de 8 compassos? Aprenda o método em 4 fases para destravar a criatividade e finalizar tracks com ritmo.",
+                fullDesc: "O Desafio Destravando Tracks entrega o passo a passo para conectar introduções, criar tensão no break e entregar um drop que prende a atenção da pista do início ao fim.",
                 benefits: [
                     "Estrutura visual testada para arranjos de E-Music",
                     "Técnicas avançadas de transição e automação de suspense",
-                    "Foco absoluto na mentalidade de finalização rápida",
+                    "Foco na mentalidade de finalização rápida",
                     "Acesso imediato à plataforma de aulas"
                 ],
                 keywords: ["destravando", "desafio", "arranjo", "workshop", "curso"],
@@ -543,13 +869,13 @@
                 title: "Dominando FL para E-Music",
                 price: "R$ 297,00",
                 imageUrl: "assets/img/dominando-fl.jpg",
-                headline: "A formação definitiva do zero ao nível profissional para você dominar o FL Studio, mixar com clareza e produzir faixas prontas para assinar com gravadoras.",
-                fullDesc: "Abra a caixa preta do FL Studio. Domine síntese, roteamento avançado de mixer, compressão paralela, alinhamento de fase e técnicas de masterização comercial para nunca mais ter músicas com som abafado.",
+                headline: "A formação do zero ao avançado para dominar o FL Studio, mixar com clareza e preparar faixas para enviar a gravadoras.",
+                fullDesc: "Abra a caixa preta do FL Studio. Domine síntese, roteamento avançado de mixer, compressão paralela, alinhamento de fase e técnicas de masterização comercial para sair do som abafado.",
                 benefits: [
-                    "Módulos estruturados do absoluto básico ao avançado",
-                    "Segredos de mixagem e masterização focados em E-Music",
+                    "Módulos estruturados do básico ao avançado",
+                    "Fundamentos de mixagem e masterização focados em E-Music",
                     "Acompanhamento prático e materiais de apoio exclusivos",
-                    "Certificado profissional de conclusão"
+                    "Certificado de conclusão"
                 ],
                 keywords: ["dominando", "fl studio", "curso", "mixagem", "masterizacao"],
                 hotmartUrl: "https://pay.hotmart.com/L96829128U?off=eg0zhrd9"
@@ -565,13 +891,13 @@
                 imageUrl: "assets/img/ttg.jpg",
                 audioDemoUrl: "assets/audio/TTG-DEMO%20FULL.mp3",
                 audioDemoLabel: "Demo Full — TTG Vol. 1",
-                headline: "Pare de perder horas testando samples fracos. Tenha em mãos os timbres encorpados e validados em pista que dão pressão imediata às suas tracks.",
-                fullDesc: "O TTG Vol. 1 foi construído por quem vive a pista de dança. São kicks pesados com sub-bass alinhado, claps estalados e top loops magnéticos desenvolvidos para arrastar direto para o FL Studio e fazer o som bater de verdade.",
+                headline: "Pare de perder horas testando samples fracos. Tenha em mãos timbres encorpados e validados em pista para dar pressão imediata às suas tracks.",
+                fullDesc: "O TTG Vol. 1 foi construído por quem vive a pista de dança. São kicks com sub-bass alinhado, claps estalados e top loops desenvolvidos para arrastar direto para o FL Studio e ganhar peso desde o primeiro beat.",
                 benefits: [
                     "Kicks calibrados com ganho e frequência sub otimizados",
-                    "Claps, Snares e Top Loops em formato WAV 24-bit puro",
-                    "Aprovados e testados em sound systems de alta potência",
-                    "100% livres de royalties para lançamentos em gravadoras"
+                    "Claps, Snares e Top Loops em formato WAV 24-bit",
+                    "Aprovados e testados em sound systems de pista",
+                    "Livres de royalties para lançamentos em gravadoras"
                 ],
                 keywords: ["ttg", "tools tech grooves", "sample pack", "kick", "groove", "bateria", "audio", "demo"],
                 hotmartUrl: "https://pay.hotmart.com/Y103718738T"
@@ -586,12 +912,12 @@
                 price: "R$ 59,00",
                 imageUrl: "assets/img/vse.jpg",
                 headline: "Os timbres de sintetizador que definem o som do Tech House moderno no Vital, com automações e macros prontos para modulação.",
-                fullDesc: "Chega de patches sem alma que somem na mixagem. O Vital Sound Essence entrega a densidade sonora dos grandes releases do Beatport direto no seu sintetizador, economizando dias de sound design.",
+                fullDesc: "Chega de patches sem corpo que somem na mixagem. O Vital Sound Essence entrega a densidade sonora dos releases de pista direto no seu sintetizador, economizando dias de sound design.",
                 benefits: [
-                    "Presets de Bass, Lead, Pluck e Synth FX de alto impacto",
-                    "Macros totalmente mapeados para modulação rápida e intuitiva",
+                    "Presets de Bass, Lead, Pluck e Synth FX de impacto",
+                    "Macros mapeados para modulação rápida e intuitiva",
                     "Timbres limpos que abrem espaço para a bateria sem embolar",
-                    "Totalmente compatível com a versão gratuita do Vital"
+                    "Compatível com a versão gratuita do Vital"
                 ],
                 keywords: ["vse", "vital", "presets", "sound design", "synth"],
                 hotmartUrl: "https://pay.hotmart.com/J79242280M?off=tk67n165"
@@ -605,10 +931,10 @@
                 title: "Projeto FL Studio Tech House Drop (Estilo Toolroom)",
                 price: "R$ 47,00",
                 imageUrl: "assets/img/HZCT001.png",
-                headline: "O projeto oficial aberto no FL Studio na linha enérgica e marcante da gigante Toolroom.",
+                headline: "Projeto aberto no FL Studio na linha enérgica e marcante inspirada na Toolroom.",
                 fullDesc: "Baixe a sessão completa com basslines encorpadas, técnicas de compressão paralela de bateria e a engenharia de som voltada para grandes pistas.",
                 benefits: [
-                    "Arquivo `.flp` com mixagem profissional avançada",
+                    "Arquivo `.flp` com mixagem estruturada",
                     "Stems de áudio individuais em alta definição WAV",
                     "Cadeia de processamento de master e sub-grupos aberta",
                     "Selo internacional Hertz Cartel com assinatura HZ"
@@ -625,8 +951,8 @@
                 title: "Projeto FL Studio Tech House Drop (Catch & Release)",
                 price: "R$ 47,00",
                 imageUrl: "assets/img/HZCT002.png",
-                headline: "O projeto estruturado na energia contagiante da gravadora Catch & Release (Fisher).",
-                fullDesc: "Estude o arranjo comercial de alto impacto, o processamento de bateria enérgica e a colocação de vocais dentro do FL Studio.",
+                headline: "Projeto estruturado na energia contagiante da gravadora Catch & Release (Fisher).",
+                fullDesc: "Estude o arranjo comercial de impacto, o processamento de bateria enérgica e a colocação de vocais dentro do FL Studio.",
                 benefits: [
                     "Estrutura de drop comercial pronta para análise",
                     "Cadeia de efeitos e plugins nativos configurados",
@@ -646,9 +972,9 @@
                 price: "R$ 47,00",
                 imageUrl: "assets/img/HZCT003.png",
                 headline: "Abra no seu FL Studio o projeto completo no peso e groove característico da Solid Grooves / Cloonee.",
-                fullDesc: "Inspecione cada plugin nativo, automação de filtro, EQ e técnica de mixagem de uma track profissional de Minimal Tech House. Acompanha todos os WAV Stems separados.",
+                fullDesc: "Inspecione cada plugin nativo, automação de filtro, EQ e técnica de mixagem de uma track de Minimal Tech House. Acompanha os WAV Stems separados.",
                 benefits: [
-                    "Arquivo `.flp` 100% aberto e limpo",
+                    "Arquivo `.flp` aberto e organizado",
                     "Mixagem estruturada com recursos nativos do FL Studio",
                     "Stems individuais em 24-bit prontos para estudo ou remix",
                     "Selo internacional Hertz Cartel com assinatura HZ"
@@ -665,7 +991,7 @@
                 title: "Projeto FL Studio Tech House Drop [HZCT005]",
                 price: "R$ 47,00",
                 imageUrl: "assets/img/HZCT005.png",
-                headline: "Projeto profissional de Tech House pronto para análise, engenharia reversa e estudo de mixagem.",
+                headline: "Projeto de Tech House pronto para análise, engenharia reversa e estudo de mixagem.",
                 fullDesc: "Sessão completa em FL Studio com arranjo de pista, processamento de bateria, sintetizadores e WAV Stems separados.",
                 benefits: [
                     "Projeto `.flp` completo e pronto para estudo",
@@ -675,31 +1001,6 @@
                 ],
                 keywords: ["hzct", "hzct005", "flp", "hertz cartel"],
                 hotmartUrl: "https://go.hotmart.com/W107688253B"
-            },
-            {
-                // TODO: Quando liberar o checkout do Mad Bass na Hotmart:
-                // 1) Mude isLocked para false
-                // 2) Defina price (ex: "R$ 49,99")
-                // 3) Cole o link oficial em hotmartUrl
-                id: "mad-bass",
-                group: "plugins",
-                type: "prod",
-                isLocked: true,
-                category: "Gerador de Basslines MIDI (Plugin)",
-                title: "MAD BASS — Gerador de Basslines MIDI",
-                price: "EM BREVE",
-                specLabel: "MIDI / BASSLINE ENGINE",
-                formatLabel: "FORMATO: PLUGIN / MIDI GENERATOR",
-                imageUrl: "assets/img/MADBASS.jpg",
-                headline: "Gerador de basslines MIDI focado em Tech House para criar grooves marcantes e testar variações de baixo direto na sua DAW.",
-                fullDesc: "O Mad Bass foi projetado para acelerar a criação de linhas de baixo de Tech House sem travar no Piano Roll. O checkout oficial na Hotmart está sendo finalizado — fique atento aos próximos vídeos do Studio Groove.",
-                benefits: [
-                    "Aguardando liberação do checkout oficial na Hotmart",
-                    "Focado em basslines MIDI para Tech House",
-                    "Workflow direto para arrastar e editar na sua DAW"
-                ],
-                keywords: ["mad bass", "madbass", "bass", "baixo", "midi", "vst", "plugin", "tech house"],
-                hotmartUrl: "https://youtube.com/@studiogroove?si=-yO36LT6euIEtxvr"
             },
             {
                 id: "HZCT004",
@@ -779,12 +1080,163 @@
             }
         ];
 
+        // 3 SERVIÇOS EXCLUSIVOS 1-A-1
+        const services = [
+            {
+                id: "mentoria",
+                accent: "cyan",
+                icon: "fa-solid fa-headset",
+                platformTag: "Google Meet · Microsoft Teams · ~2h30",
+                badge: "SESSÃO AO VIVO",
+                category: "Mentoria Individual Online",
+                title: "Mentoria 1 a 1 de Produção Musical",
+                pricePrefix: "Investimento inicial",
+                price: "R$ 400,00",
+                headline: "Abrimos o seu projeto ao vivo por cerca de 2h30 para destravar groove, low-end, arranjo e decisões de mixagem na prática.",
+                fullDesc: "Sessão individual e ao vivo via Google Meet ou Microsoft Teams com compartilhamento de tela.",
+                benefits: [
+                    "Chamada individual ao vivo de ~2h30 (Meet ou Teams)",
+                    "Análise prática direto no seu projeto aberto",
+                    "Diagnóstico de groove, mixagem, arranjo e timbres",
+                    "Plano claro para aplicar nas próximas tracks"
+                ],
+                ctaLabel: "VER PÁGINA DA MENTORIA",
+                note: "Abre a página completa da Mentoria",
+                contactMessage: "Fala Warley! Tenho interesse na Mentoria 1 a 1 (~2h30 no Google Meet / Teams) a partir de R$ 400. Quais horários você tem disponíveis?"
+            },
+            {
+                id: "mixmaster",
+                accent: "green",
+                icon: "fa-solid fa-sliders",
+                platformTag: "Entrega em até 4 dias · 2 a 3 revisões",
+                badge: "ÁUDIO & FINALIZAÇÃO",
+                category: "Serviço de Mixagem & Masterização",
+                title: "Mixagem e Masterização",
+                pricePrefix: "A partir de",
+                price: "R$ 300,00",
+                headline: "Deixo sua track equilibrada, limpa no sub-grave e competitiva com as referências da pista em até 4 dias.",
+                fullDesc: "Serviço focado em Tech House, House, Deep Tech e vertentes. Controle de dinâmica, separação de frequências, relação kick/bass, imagem estéreo e masterização pronta para pista e streaming — com entrega em até 4 dias e 2 a 3 revisões conforme o projeto.",
+                benefits: [
+                    "Entrega em até 4 dias após o envio dos stems",
+                    "Inclui 2 a 3 revisões conforme o escopo do projeto",
+                    "Equilíbrio fino entre kick, sub-bass, percussão e elementos",
+                    "Master em WAV alta resolução (club e streaming sob combinado)"
+                ],
+                ctaLabel: "ORÇAR MIX & MASTER NO WHATSAPP",
+                note: "Prazo: até 4 dias · 2 a 3 revisões",
+                contactMessage: "Fala Warley! Quero fazer um orçamento de Mixagem e Masterização (a partir de R$ 300, entrega em até 4 dias) para uma track minha."
+            },
+            {
+                id: "ghost",
+                accent: "orange",
+                icon: "fa-solid fa-music",
+                platformTag: "Entrega em até 8 dias · 2 a 3 revisões",
+                badge: "PRODUÇÃO EXCLUSIVA",
+                category: "Ghost Producer",
+                title: "Ghost Producer",
+                pricePrefix: "A partir de",
+                price: "R$ 600,00",
+                headline: "Produção completa e exclusiva sob medida para sua identidade artística, entregue em até 8 dias com total sigilo.",
+                fullDesc: "Desenvolvimento completo de tracks de Tech House, House ou Deep Tech a partir do seu briefing e referências sonoras. Entrega em até 8 dias com mixagem e masterização incluídas e 2 a 3 revisões conforme o projeto.",
+                benefits: [
+                    "Entrega em até 8 dias conforme briefing alinhado",
+                    "Inclui 2 a 3 revisões conforme o escopo do projeto",
+                    "Mixagem e masterização incluídas no fluxo de entrega",
+                    "Sigilo total e alinhamento de prévias antes da finalização"
+                ],
+                ctaLabel: "COTAR GHOST NO WHATSAPP",
+                note: "Prazo: até 8 dias · 2 a 3 revisões",
+                contactMessage: "Fala Warley! Tenho interesse no serviço de Ghost Producer (a partir de R$ 600, entrega em até 8 dias) e quero alinhar um briefing."
+            }
+        ];
+
         let currentFeaturedId = products[0].id;
         let activeCategory = "all";
         let lastXmasActive = Date.now() < XMAS_DEADLINE;
         let playingProductId = null;
 
         const audioEl = document.getElementById('global-audio');
+
+        function getWhatsAppUrl(message) {
+            return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+        }
+
+        function getServiceAccentClasses(accent) {
+            if (accent === "cyan") {
+                return {
+                    card: "service-card-cyan",
+                    badge: "text-cyan-300 bg-cyan-950/60 border-cyan-500/35",
+                    iconBox: "bg-cyan-500/10 text-cyan-300 border-cyan-500/30",
+                    modalIconBg: "bg-gradient-to-br from-cyan-950/80 via-[#091118] to-[#07080B] text-cyan-300",
+                    modalBorder: "border-cyan-500/45",
+                    price: "text-cyan-300",
+                    check: "text-cyan-400",
+                    btn: "btn-service-cyan"
+                };
+            }
+            if (accent === "green") {
+                return {
+                    card: "service-card-green",
+                    badge: "text-[#00FF66] bg-[#00FF66]/10 border-[#00FF66]/35",
+                    iconBox: "bg-[#00FF66]/10 text-[#00FF66] border-[#00FF66]/30",
+                    modalIconBg: "bg-gradient-to-br from-emerald-950/80 via-[#07120D] to-[#07080B] text-[#00FF66]",
+                    modalBorder: "border-[#00FF66]/40",
+                    price: "text-[#00FF66]",
+                    check: "text-[#00FF66]",
+                    btn: "btn-service-green"
+                };
+            }
+            return {
+                card: "service-card-orange",
+                badge: "text-[#FF6600] bg-[#FF6600]/15 border-[#FF6600]/35",
+                iconBox: "bg-[#FF6600]/12 text-[#FF6600] border-[#FF6600]/35",
+                modalIconBg: "bg-gradient-to-br from-orange-950/80 via-[#140B07] to-[#07080B] text-[#FF6600]",
+                modalBorder: "border-[#FF6600]/45",
+                price: "text-[#FF6600]",
+                check: "text-[#FF6600]",
+                btn: "btn-fl-primary"
+            };
+        }
+
+        function openMentoriaPage() {
+            closeModal();
+            document.getElementById('store-view').classList.add('hidden');
+            document.getElementById('mentoria-view').classList.remove('hidden');
+
+            const mentoria = services.find(s => s.id === 'mentoria');
+            if (mentoria) {
+                const waUrl = getWhatsAppUrl(mentoria.contactMessage);
+                document.getElementById('mentoria-cta-top').href = waUrl;
+                document.getElementById('mentoria-cta-bottom').href = waUrl;
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            try {
+                const url = new URL(window.location.href);
+                url.searchParams.set('serv', 'mentoria');
+                window.history.replaceState({}, '', url);
+            } catch (_) {}
+        }
+
+        function showStoreView(targetSectionId = null) {
+            document.getElementById('mentoria-view').classList.add('hidden');
+            document.getElementById('store-view').classList.remove('hidden');
+
+            try {
+                const url = new URL(window.location.href);
+                url.searchParams.delete('serv');
+                window.history.replaceState({}, '', url);
+            } catch (_) {}
+
+            if (targetSectionId) {
+                setTimeout(() => {
+                    const el = document.getElementById(targetSectionId);
+                    if (el) el.scrollIntoView({ behavior: 'smooth' });
+                }, 40);
+            } else {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
 
         function normalizeText(value) {
             return String(value || '')
@@ -957,7 +1409,6 @@
             if (heroEl) heroEl.innerText = text;
             if (modalEl) modalEl.innerText = text;
 
-            // Se o prazo virou com a aba aberta, re-renderiza automaticamente no preço cheio
             if (lastXmasActive !== nowActive) {
                 lastXmasActive = nowActive;
                 const featured = products.find(p => p.id === currentFeaturedId) || products[0];
@@ -988,10 +1439,86 @@
             filterCatalog();
         }
 
+        function renderServicesSection() {
+            const container = document.getElementById('services-container');
+            container.innerHTML = services.map(service => {
+                const ui = getServiceAccentClasses(service.accent);
+                const isMentoria = service.id === 'mentoria';
+                const contactUrl = getWhatsAppUrl(service.contactMessage);
+
+                const cardAction = isMentoria
+                    ? `onclick="openMentoriaPage()"`
+                    : `onclick="openServiceModal('${service.id}')"`;
+
+                const ctaHtml = isMentoria
+                    ? `<button type="button" onclick="event.stopPropagation(); openMentoriaPage();" class="${ui.btn} w-full py-3.5 px-4 rounded-xl text-xs flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                            <span>${service.ctaLabel}</span>
+                       </button>`
+                    : `<a href="${contactUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="${ui.btn} w-full py-3.5 px-4 rounded-xl text-xs flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-sm"></i>
+                            <span>${service.ctaLabel}</span>
+                       </a>`;
+
+                return `
+                    <article ${cardAction} class="service-card ${ui.card} rounded-2xl p-6 flex flex-col justify-between gap-6 cursor-pointer group">
+                        <div class="space-y-4">
+                            <div class="flex items-start justify-between gap-3">
+                                <div class="w-12 h-12 rounded-2xl border flex items-center justify-center text-xl ${ui.iconBox}">
+                                    <i class="${service.icon}"></i>
+                                </div>
+                                <span class="text-[10px] font-mono font-bold px-2.5 py-1 rounded-md border uppercase tracking-wider ${ui.badge}">
+                                    ${service.badge}
+                                </span>
+                            </div>
+
+                            <div class="space-y-1.5">
+                                <span class="text-[10px] font-mono text-zinc-400 uppercase tracking-widest block">
+                                    ${service.platformTag}
+                                </span>
+                                <h3 class="text-xl font-black text-white leading-snug">
+                                    ${service.title}
+                                </h3>
+                            </div>
+
+                            <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                                ${service.headline}
+                            </p>
+
+                            <ul class="space-y-2 pt-1 font-mono text-[11px] text-zinc-300">
+                                ${service.benefits.slice(0, 3).map(b => `
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check ${ui.check} mt-0.5 shrink-0"></i>
+                                        <span>${b}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+
+                        <div class="space-y-3 pt-4 border-t border-zinc-800/80">
+                            <div class="flex items-end justify-between gap-2">
+                                <div>
+                                    <span class="text-[10px] font-mono text-zinc-500 uppercase block">${service.pricePrefix}</span>
+                                    <span class="text-2xl font-mono font-black ${ui.price}">${service.price}</span>
+                                </div>
+                                <span class="text-[10px] font-mono text-zinc-400 group-hover:text-white flex items-center gap-1 transition-colors">
+                                    ${isMentoria ? 'ABRIR PÁGINA' : 'VER ESCOPO'} <i class="fa-solid fa-arrow-right text-[9px]"></i>
+                                </span>
+                            </div>
+
+                            ${ctaHtml}
+                            <p class="text-[10px] font-mono text-zinc-500 text-center">${service.note}</p>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
         function initApp() {
             const urlParams = new URLSearchParams(window.location.search);
             const flpParam = urlParams.get('flp');
             const prodParam = urlParams.get('prod');
+            const servParam = urlParams.get('serv');
             const searchParam = urlParams.get('search');
 
             let featuredProduct = products[0];
@@ -1008,6 +1535,7 @@
             currentFeaturedId = featuredProduct.id;
             renderLandingHero(featuredProduct);
             renderCategoryFilters();
+            renderServicesSection();
 
             updateXmasCountdown();
             setInterval(updateXmasCountdown, 1000);
@@ -1017,6 +1545,20 @@
                 filterCatalog(searchParam);
             } else {
                 filterCatalog("");
+            }
+
+            if (servParam) {
+                const targetServ = normalizeText(servParam);
+                if (targetServ === 'mentoria') {
+                    openMentoriaPage();
+                } else {
+                    const foundServ = services.find(s => normalizeText(s.id) === targetServ);
+                    if (foundServ) {
+                        const section = document.getElementById('servicos-exclusivos');
+                        if (section) section.scrollIntoView({ behavior: 'smooth' });
+                        setTimeout(() => openServiceModal(foundServ.id), 250);
+                    }
+                }
             }
         }
 
@@ -1056,11 +1598,9 @@
             document.getElementById('hero-title').innerText = product.title;
             document.getElementById('hero-headline').innerText = product.headline;
             document.getElementById('hero-price').innerText = getDisplayPrice(product);
-            document.getElementById('hero-price').className = isXmas
+            document.getElementById('hero-price').className = isXmas || product.isLocked
                 ? "text-3xl font-mono font-black text-amber-400"
-                : product.isLocked
-                    ? "text-3xl font-mono font-black text-amber-400"
-                    : "text-3xl font-mono font-black text-[#FF6600]";
+                : "text-3xl font-mono font-black text-[#FF6600]";
 
             const oldPriceEl = document.getElementById('hero-old-price');
             const discountPill = document.getElementById('hero-discount-pill');
@@ -1106,7 +1646,7 @@
             } else {
                 statusPill.className = "text-xs font-mono text-[#00FF66] bg-[#00FF66]/10 px-2.5 py-1 rounded border border-[#00FF66]/30";
                 statusPill.innerText = "Acesso Imediato";
-                guaranteeRow.innerHTML = `<i class="fa-solid fa-shield-halved text-[#00FF66]"></i><span>Garantia incondicional de 7 dias (Risco Zero pela Hotmart)</span>`;
+                guaranteeRow.innerHTML = `<i class="fa-solid fa-shield-halved text-[#00FF66]"></i><span>Garantia incondicional de 7 dias pela Hotmart</span>`;
             }
 
             document.getElementById('hero-benefits').innerHTML = getDisplayBenefits(product).map(b => `
@@ -1185,7 +1725,6 @@
 
                 const card = document.createElement('div');
                 card.onclick = () => openModal(product.id);
-
                 const audioHtml = product.audioDemoUrl ? buildAudioWidget(product) : '';
 
                 if (product.isLocked) {
@@ -1280,7 +1819,6 @@
             if (!product) return;
 
             const isXmas = isXmasActive(product);
-
             const modalXmasBanner = document.getElementById('modal-xmas-banner');
             modalXmasBanner.classList.toggle('hidden', !isXmas);
             modalXmasBanner.classList.toggle('flex', isXmas);
@@ -1289,11 +1827,16 @@
                 ? "bg-[#120B0D] w-full max-w-2xl rounded-3xl border border-amber-500/50 p-6 lg:p-8 relative space-y-6 max-h-[90vh] overflow-y-auto shadow-2xl"
                 : "bg-[#0D0E15] w-full max-w-2xl rounded-3xl border border-[#FF6600]/40 p-6 lg:p-8 relative space-y-6 max-h-[90vh] overflow-y-auto shadow-2xl";
 
+            const serviceIconBox = document.getElementById('modal-service-icon');
+            serviceIconBox.classList.add('hidden');
+            serviceIconBox.classList.remove('flex');
+
             const modalImg = document.getElementById('modal-image');
             modalImg.alt = product.title;
             resetImageElement(modalImg, 'modal-image-fallback', product.imageUrl);
 
             document.getElementById('modal-category').innerText = product.category;
+            document.getElementById('modal-category').className = "text-xs font-mono text-[#FF6600] uppercase tracking-widest bg-[#FF6600]/10 px-3 py-1 rounded-md border border-[#FF6600]/30 inline-block";
             document.getElementById('modal-title').innerText = product.title;
             document.getElementById('modal-price').innerText = getDisplayPrice(product);
             document.getElementById('modal-price').className = isXmas || product.isLocked
@@ -1356,6 +1899,69 @@
             document.getElementById('product-modal').classList.remove('hidden');
             document.body.classList.add('overflow-hidden');
             syncAudioUI();
+        }
+
+        function openServiceModal(serviceId) {
+            if (serviceId === 'mentoria') {
+                openMentoriaPage();
+                return;
+            }
+            const service = services.find(s => s.id === serviceId);
+            if (!service) return;
+
+            const ui = getServiceAccentClasses(service.accent);
+            const contactUrl = getWhatsAppUrl(service.contactMessage);
+
+            const modalXmasBanner = document.getElementById('modal-xmas-banner');
+            modalXmasBanner.classList.add('hidden');
+            modalXmasBanner.classList.remove('flex');
+
+            document.getElementById('modal-box').className = `bg-[#0D0E15] w-full max-w-2xl rounded-3xl border ${ui.modalBorder} p-6 lg:p-8 relative space-y-6 max-h-[90vh] overflow-y-auto shadow-2xl`;
+
+            document.getElementById('modal-image').classList.add('hidden');
+            const fallback = document.getElementById('modal-image-fallback');
+            fallback.classList.add('hidden');
+            fallback.classList.remove('flex');
+            const overlayBadge = document.getElementById('modal-overlay-badge');
+            overlayBadge.classList.add('hidden');
+            overlayBadge.classList.remove('flex');
+
+            const serviceIconBox = document.getElementById('modal-service-icon');
+            serviceIconBox.className = `absolute inset-0 flex flex-col items-center justify-center gap-2 p-4 text-center ${ui.modalIconBg}`;
+            serviceIconBox.innerHTML = `
+                <i class="${service.icon} text-4xl"></i>
+                <span class="text-[10px] font-mono uppercase tracking-widest opacity-85">${service.badge}</span>
+            `;
+
+            document.getElementById('modal-category').innerText = service.platformTag;
+            document.getElementById('modal-category').className = `text-xs font-mono uppercase tracking-widest px-3 py-1 rounded-md border inline-block ${ui.badge}`;
+            document.getElementById('modal-title').innerText = service.title;
+            document.getElementById('modal-old-price').classList.add('hidden');
+            document.getElementById('modal-discount-badge').classList.add('hidden');
+            document.getElementById('modal-price').innerText = `${service.pricePrefix} ${service.price}`;
+            document.getElementById('modal-price').className = `text-2xl font-mono font-black ${ui.price}`;
+            document.getElementById('modal-desc').innerText = service.fullDesc;
+
+            const modalAudioBox = document.getElementById('modal-audio-box');
+            modalAudioBox.innerHTML = '';
+            modalAudioBox.classList.add('hidden');
+
+            document.getElementById('modal-bullets').innerHTML = service.benefits.map(b => `
+                <div class="flex items-start space-x-2">
+                    <i class="fa-solid fa-check ${ui.check} mt-0.5 shrink-0"></i>
+                    <span>${b}</span>
+                </div>
+            `).join('');
+
+            document.getElementById('modal-guarantee-text').innerHTML = `<i class="fa-brands fa-whatsapp text-[#25D366]"></i> ${service.note}`;
+
+            const checkoutBtn = document.getElementById('modal-checkout-btn');
+            checkoutBtn.href = contactUrl;
+            checkoutBtn.className = `${ui.btn} px-6 py-3 rounded-xl text-xs transition-all flex items-center space-x-2`;
+            checkoutBtn.innerHTML = `<i class="fa-brands fa-whatsapp text-sm"></i> <span>${service.ctaLabel}</span>`;
+
+            document.getElementById('product-modal').classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
         }
 
         function closeModal() {

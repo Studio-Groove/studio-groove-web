@@ -2,14 +2,14 @@
 <html lang="pt-BR" class="dark">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Studio Groove | Combo Virada 2027 (3 em 1) · Assets &amp; Serviços</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Studio Groove | Combo Tech House 3 em 1 · Assets &amp; Serviços</title>
 
     <!-- OPEN GRAPH (PRÉVIA NO WHATSAPP / REDES SOCIAIS) -->
-    <meta name="title" content="Combo Virada 2027 · Aura X + TTG + Vital Sound Essence">
-    <meta property="og:title" content="Combo Virada 2027 (3 em 1) · R$ 119,90 (38% OFF)">
-    <meta property="og:description" content="Menos loop travado. Mais track pronta. Aura X + Pack TTG Vol. 1 + 151 presets de Vital (R$ 193 avulso) por R$ 119,90 até 31/12.">
-    <meta property="og:image" content="https://studio-groove.vercel.app/assets/img/banner-virada-tech-house.jpg">
+    <meta name="title" content="Combo Tech House 3 em 1 · Studio Groove">
+    <meta property="og:title" content="Combo Tech House 3 em 1 · Studio Groove (R$ 147,00 · 24% OFF)">
+    <meta property="og:description" content="Aura X (Windows VST3) + Pack TTG Vol. 1 (WAV 24-bit) + Vital Sound Essence (151 presets completos pagos, R$ 59 avulso). De R$ 193,00 por R$ 147,00 à vista (24% OFF) ou 12x de R$ 15,20.">
+    <meta property="og:image" content="https://studio-groove.vercel.app/assets/img/combo-tech-house-3em1.jpg">
     <meta property="og:url" content="https://studio-groove.vercel.app/">
     <meta property="og:type" content="website">
 
@@ -26,18 +26,137 @@
             --gold: #F59E0B;
             --orange: #FF6600;
             --green: #00FF66;
+            --target-size: 24px;
         }
 
-        html { scroll-behavior: smooth; }
+        @media (pointer: coarse) {
+            :root { --target-size: 44px; }
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 4.5rem;
+            scroll-padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+        }
 
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
             background-color: var(--bg);
             color: #F4F4F5;
             -webkit-font-smoothing: antialiased;
+            overflow-wrap: break-word;
+        }
+
+        h1, h2, h3 { text-wrap: balance; }
+        p, li { text-wrap: pretty; }
+
+        .hero-mini-title { font-size: clamp(1.12rem, 0.95rem + 1.1vw, 1.55rem); }
+        .sales-h1 { font-size: clamp(1.5rem, 1.1rem + 2.2vw, 2.5rem); }
+
+        .service-card {
+            position: relative;
+            overflow: hidden;
+            background: #0C0E14;
+            transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-3px);
+        }
+        .service-card-cyan {
+            background: radial-gradient(120% 80% at 0% 0%, rgba(34, 211, 238, 0.13) 0%, rgba(12, 14, 20, 0.98) 58%);
+            border: 1px solid rgba(34, 211, 238, 0.35);
+        }
+        .service-card-cyan:hover {
+            border-color: rgba(103, 232, 249, 0.75);
+            box-shadow: 0 16px 38px -14px rgba(34, 211, 238, 0.3);
+        }
+        .service-card-green {
+            background: radial-gradient(120% 80% at 0% 0%, rgba(0, 255, 102, 0.11) 0%, rgba(12, 14, 20, 0.98) 58%);
+            border: 1px solid rgba(0, 255, 102, 0.3);
+        }
+        .service-card-green:hover {
+            border-color: rgba(0, 255, 102, 0.7);
+            box-shadow: 0 16px 38px -14px rgba(0, 255, 102, 0.26);
+        }
+        .service-card-orange {
+            background: radial-gradient(120% 80% at 0% 0%, rgba(255, 102, 0, 0.13) 0%, rgba(12, 14, 20, 0.98) 58%);
+            border: 1px solid rgba(255, 102, 0, 0.35);
+        }
+        .service-card-orange:hover {
+            border-color: rgba(255, 133, 51, 0.78);
+            box-shadow: 0 16px 38px -14px rgba(255, 102, 0, 0.3);
+        }
+
+        :where(button, input, [role="tab"], nav button) {
+            min-block-size: var(--target-size);
         }
 
         .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+        .tabs-scroller {
+            display: flex;
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            gap: 0.5rem;
+            padding-block-end: 0.25rem;
+            scrollbar-width: none;
+            scroll-snap-type: inline proximity;
+            -webkit-overflow-scrolling: touch;
+        }
+        .tabs-scroller::-webkit-scrollbar { display: none; }
+
+        .tab-chip {
+            position: relative;
+            flex: none;
+            white-space: nowrap;
+            scroll-snap-align: start;
+            background: transparent;
+            color: #A1A1AA;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+        }
+
+        .tab-chip:hover { color: #FFFFFF; border-color: rgba(255, 255, 255, 0.25); }
+
+        .tab-chip[aria-selected="true"] {
+            background: rgba(245, 158, 11, 0.14);
+            color: #FBBF24;
+            border-color: rgba(245, 158, 11, 0.55);
+        }
+
+        .tab-chip[aria-selected="true"]::after {
+            content: "";
+            position: absolute;
+            inset: auto 0.75rem -1px;
+            border-block-end: 2px solid #FBBF24;
+        }
+
+        .tab-chip-flp {
+            border-color: rgba(34, 211, 238, 0.35);
+            color: #67E8F9;
+        }
+
+        .tab-chip-flp:hover {
+            border-color: rgba(34, 211, 238, 0.7);
+            color: #CFFAFE;
+            background: rgba(34, 211, 238, 0.08);
+        }
+
+        .tab-chip-flp[aria-selected="true"] {
+            background: rgba(34, 211, 238, 0.14);
+            color: #67E8F9;
+            border-color: rgba(34, 211, 238, 0.65);
+        }
+
+        .tab-chip-flp[aria-selected="true"]::after {
+            border-block-end-color: #22D3EE;
+        }
+
+        .mobile-sticky-bar {
+            padding-bottom: max(0.75rem, env(safe-area-inset-bottom, 0px));
+            padding-left: max(1rem, env(safe-area-inset-left, 0px));
+            padding-right: max(1rem, env(safe-area-inset-right, 0px));
+        }
 
         .btn-primary {
             background: linear-gradient(135deg, #FDE047 0%, #F59E0B 55%, #EA580C 100%);
@@ -126,87 +245,61 @@
     <audio id="global-audio" preload="none"></audio>
 
     <!-- HEADER ULTRA-LIMPO -->
-    <header class="sticky top-0 z-50 bg-[#050608]/92 backdrop-blur-md border-b border-white/[0.07]">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
-            <button type="button" onclick="showStoreView()" class="flex items-center gap-2.5 cursor-pointer group">
+    <header class="sticky top-0 z-50 bg-[#050608]/95 backdrop-blur-md border-b border-white/[0.07]">
+        <div class="max-w-5xl mx-auto px-3 sm:px-6 h-14 flex items-center justify-between gap-2">
+            <button type="button" onclick="showStoreView()" class="flex items-center gap-2 cursor-pointer group shrink-0">
                 <span class="w-7 h-7 rounded-lg bg-amber-400/15 border border-amber-400/40 text-amber-300 font-mono font-extrabold text-xs flex items-center justify-center">SG</span>
-                <span class="font-extrabold tracking-wide text-white text-xs sm:text-sm group-hover:text-amber-300 transition-colors">STUDIO GROOVE</span>
+                <span class="font-extrabold tracking-wide text-white text-[11px] sm:text-sm group-hover:text-amber-300 transition-colors whitespace-nowrap">STUDIO GROOVE</span>
             </button>
 
-            <nav class="flex items-center gap-3 sm:gap-5 text-xs font-medium text-zinc-400">
-                <button type="button" onclick="openComboPage()" class="text-amber-300 hover:text-amber-200 font-bold cursor-pointer">Combo</button>
-                <button type="button" onclick="showStoreView('catalogo')" class="hover:text-white transition-colors cursor-pointer">Catálogo</button>
-                <button type="button" onclick="showStoreView('servicos')" class="hover:text-white transition-colors cursor-pointer">Serviços</button>
-                <span class="hidden sm:inline-flex items-center gap-1.5 font-mono text-[11px] text-amber-300/90 bg-amber-500/10 border border-amber-500/25 px-2.5 py-1 rounded-full">
-                    <i class="fa-regular fa-clock text-[10px]"></i>
-                    <span id="nav-countdown">00d 00h 00m</span>
-                </span>
+            <nav aria-label="Navegação principal" class="flex items-center gap-2.5 sm:gap-5 text-[11px] sm:text-xs font-medium text-zinc-400">
+                <button type="button" onclick="openComboPage()" class="text-amber-300 hover:text-amber-200 font-bold cursor-pointer whitespace-nowrap px-1">Combo</button>
+                <button type="button" onclick="openCatalogTab('all')" class="hover:text-white transition-colors cursor-pointer whitespace-nowrap px-1">Catálogo</button>
+                <button type="button" onclick="openCatalogTab('flp')" class="text-cyan-300/90 hover:text-cyan-200 transition-colors cursor-pointer whitespace-nowrap px-1">FLPs</button>
+                <button type="button" onclick="showStoreView('servicos')" class="hover:text-white transition-colors cursor-pointer whitespace-nowrap px-1">Serviços</button>
             </nav>
         </div>
     </header>
 
     <!-- ===================================================== -->
-    <!-- VISÃO 1: VITRINE PRINCIPAL (BANNER NO TOPO)           -->
+    <!-- VISÃO 1: VITRINE PRINCIPAL (IMAGEM + 1 ÚNICO BOTÃO)   -->
     <!-- ===================================================== -->
-    <main id="store-view" class="flex-grow max-w-5xl w-full mx-auto px-4 sm:px-6 pt-5 pb-16 space-y-16">
+    <main id="store-view" class="flex-grow max-w-5xl w-full mx-auto px-3 sm:px-6 pt-3 sm:pt-6 pb-16 space-y-12 sm:space-y-16">
 
-        <!-- TOPO PADRÃO: BANNER VIRADA + OFERTA DIRETA -->
-        <section id="virada-top-hero" class="space-y-6">
-            <!-- BANNER NO TOPO ABSOLUTO (MOBILE E DESKTOP) -->
-            <a href="https://pay.hotmart.com/T109204678C" target="_blank" rel="noopener noreferrer" class="block w-full rounded-2xl overflow-hidden border border-amber-500/30 shadow-2xl shadow-black/80 group bg-[#080A0F]">
+        <!-- TOPO PADRÃO ULTRA-LIMPO: IMAGEM DO COMBO + MINI COPY + 1 ÚNICO BOTÃO -->
+        <section id="combo-top-hero" class="max-w-3xl mx-auto space-y-3.5 sm:space-y-4">
+            <button type="button" onclick="openComboPage()" aria-label="Abrir página completa do Combo Tech House 3 em 1" class="block w-full rounded-2xl overflow-hidden border border-amber-500/35 shadow-2xl shadow-black/85 group bg-[#080A0F] cursor-pointer text-left">
                 <img
-                    src="assets/img/banner-virada-tech-house.jpg"
-                    alt="Combo Virada 2027 - 3 em 1 Studio Groove: Aura X + Tools Tech Grooves + Vital Sound Essence"
+                    src="assets/img/combo-tech-house-3em1.jpg"
+                    alt="Combo Tech House 3 em 1 · Studio Groove: Aura X + Tools Tech Grooves Vol. 1 + Vital Sound Essence"
+                    width="1024"
+                    height="686"
                     fetchpriority="high"
                     decoding="async"
-                    onerror="handleImgError(this, 'assets/img/banner-virada-tech-house.jpg')"
-                    class="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.015]"
+                    onerror="handleImgError(this, 'assets/img/combo-tech-house-3em1.jpg')"
+                    class="w-full aspect-[1024/686] h-auto object-cover block transition-transform duration-500 group-hover:scale-[1.015]"
                 >
                 <div class="img-fallback hidden py-14 flex-col items-center justify-center text-center text-zinc-500 font-mono text-xs">
                     <i class="fa-solid fa-image text-2xl mb-2"></i>
                     <span>Imagem não encontrada</span>
                     <span class="fallback-path text-[10px] mt-1"></span>
                 </div>
-            </a>
+            </button>
 
-            <!-- BLOCO DE CONVERSÃO MINIMALISTA (DIRETO AO PONTO) -->
-            <div class="max-w-3xl mx-auto text-center space-y-5 pt-1">
-                <div class="inline-flex items-center gap-2 text-[11px] font-mono text-amber-300/95 bg-amber-500/10 border border-amber-500/25 px-3 py-1 rounded-full">
-                    <span>BLACK DA VIRADA · 38% OFF</span>
-                    <span class="text-zinc-600">•</span>
-                    <span>ENCERRA EM <strong id="hero-countdown" class="text-white">00d 00h 00m 00s</strong></span>
-                </div>
-
-                <h1 class="text-2xl sm:text-4xl lg:text-[42px] font-black text-white tracking-tight leading-[1.1]">
-                    Menos loop travado. <span class="text-amber-300">Mais track pronta.</span>
-                </h1>
-
-                <p class="text-sm sm:text-base text-zinc-400 max-w-xl mx-auto leading-relaxed">
-                    Bateria calibrada de pista (<strong class="text-zinc-200">TTG Vol. 1</strong>), melodias MIDI no tom em 1 clique (<strong class="text-zinc-200">Aura X</strong>) e <strong class="text-zinc-200">151 presets</strong> pro Vital gratuito (<strong class="text-zinc-200">VSE</strong>).
+            <div class="max-w-xl mx-auto text-center space-y-1.5 px-1 pt-0.5">
+                <p class="hero-mini-title font-black text-white tracking-tight leading-snug">
+                    Seu drop ainda soa magro perto das referências? <span class="text-amber-300">Bateria com pressão de club, hooks MIDI em 1 clique e 151 timbres prontos pro Vital.</span>
                 </p>
-
-                <!-- PREÇO LIMPO -->
-                <div class="flex flex-wrap items-baseline justify-center gap-x-3 gap-y-1 pt-1 font-mono">
-                    <span class="text-sm text-zinc-500 line-through">R$ 193,00</span>
-                    <span class="text-3xl sm:text-4xl font-black text-white">R$ 119,90</span>
-                    <span class="text-xs sm:text-sm text-amber-300">ou 12x de R$ 12,40</span>
-                </div>
-
-                <!-- CTAs -->
-                <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
-                    <a href="https://pay.hotmart.com/T109204678C" target="_blank" rel="noopener noreferrer" class="btn-primary w-full sm:w-auto px-8 py-4 rounded-xl text-sm sm:text-base inline-flex items-center justify-center gap-2.5">
-                        <i class="fa-solid fa-bolt"></i>
-                        <span>GARANTIR O COMBO AGORA</span>
-                    </a>
-                    <button type="button" onclick="openComboPage()" class="btn-secondary w-full sm:w-auto px-6 py-4 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer">
-                        <span>Ver detalhes e ouvir demo</span>
-                        <i class="fa-solid fa-arrow-right text-[11px] text-amber-400"></i>
-                    </button>
-                </div>
-
-                <p class="text-[11px] font-mono text-zinc-500">
-                    Acesso imediato na Hotmart · Garantia de 7 dias · 100% Royalties Free
+                <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                    Pare de garimpar sample fraco ou brigar com timbre amador — <strong class="text-zinc-200">ouça a demo real</strong> e veja tudo que vem no Combo (<strong class="text-amber-300 font-mono">24% OFF</strong>).
                 </p>
+            </div>
+
+            <div class="flex justify-center pt-0.5">
+                <button type="button" onclick="openComboPage()" class="btn-primary w-full sm:w-auto sm:min-w-[340px] min-h-[54px] px-7 py-4 rounded-xl text-sm sm:text-base inline-flex items-center justify-center gap-2.5 cursor-pointer">
+                    <span>VER TUDO QUE VEM NO COMBO</span>
+                    <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+                </button>
             </div>
         </section>
 
@@ -238,214 +331,316 @@
                             <span>GARANTIR AGORA</span>
                         </a>
                         <button type="button" onclick="openComboPage()" class="btn-secondary px-5 py-3.5 rounded-xl text-xs font-mono text-amber-300 cursor-pointer">
-                            Ver Combo 3 em 1 (38% OFF)
+                            Ver Combo Tech House 3 em 1 (24% OFF)
                         </button>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- CATÁLOGO LIMPO -->
-        <section id="catalogo" class="space-y-6 scroll-mt-20 border-t border-white/[0.07] pt-12">
+        <!-- CATÁLOGO LIMPO (FLPs OCULTOS ATRÁS DA GUIA FLPs) -->
+        <section id="catalogo" class="space-y-5 scroll-mt-16 border-t border-white/[0.07] pt-10 sm:pt-12">
             <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
-                <div>
-                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Catálogo Individual</h2>
-                    <p id="catalog-count" class="text-xs font-mono text-zinc-500 mt-1">Carregando...</p>
+                <div class="space-y-1">
+                    <h2 id="catalog-heading" class="text-xl sm:text-2xl font-black text-white tracking-tight">Catálogo Studio Groove</h2>
+                    <p id="catalog-count" class="text-xs font-mono text-zinc-500">Carregando...</p>
                 </div>
 
                 <div class="relative w-full md:w-72">
-                    <i class="fa-solid fa-magnifying-glass text-[11px] text-zinc-500 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
-                    <input type="text" id="searchInput" oninput="filterCatalog()" placeholder="Buscar produto..." class="w-full bg-[#0C0E14] text-xs text-white placeholder-zinc-500 pl-9 pr-4 py-2.5 rounded-xl border border-white/10 focus:outline-none focus:border-amber-500/60 transition-colors">
+                    <i class="fa-solid fa-magnifying-glass text-[11px] text-zinc-500 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true"></i>
+                    <input type="text" id="searchInput" oninput="filterCatalog()" placeholder="Buscar plugin, pack, curso ou FLP..." class="w-full min-h-[42px] bg-[#0C0E14] text-xs text-white placeholder-zinc-500 pl-9 pr-4 py-2.5 rounded-xl border border-white/10 focus:outline-none focus:border-amber-500/60 transition-colors">
                 </div>
             </div>
 
-            <div id="category-filters" class="flex flex-wrap gap-2"></div>
-            <div id="cards-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+            <div id="category-filters" role="tablist" aria-label="Categorias do catálogo" class="tabs-scroller"></div>
+
+            <!-- BANNER CONTEXTUAL (VISÍVEL APENAS NA GUIA FLPs) -->
+            <div id="flp-context-banner" class="hidden rounded-2xl border border-cyan-500/30 bg-cyan-500/[0.07] px-4 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+                <div class="space-y-0.5">
+                    <span class="text-[10px] font-mono uppercase tracking-widest text-cyan-300 block">Acervo Hertz Cartel · Projetos Abertos</span>
+                    <p class="text-xs text-zinc-300 leading-relaxed">Arquivos <strong class="text-white">.flp</strong> + <strong class="text-white">Stems WAV 24-bit</strong> para estudo e engenharia reversa no FL Studio.</p>
+                </div>
+                <button type="button" onclick="setCategory('all')" class="text-[11px] font-mono text-zinc-300 hover:text-white inline-flex items-center gap-1.5 self-start sm:self-center shrink-0 cursor-pointer">
+                    <i class="fa-solid fa-arrow-left text-[10px]" aria-hidden="true"></i> Voltar ao catálogo
+                </button>
+            </div>
+
+            <div id="cards-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"></div>
+
+            <!-- PROJETOS EM BREVE (RECOLHIDOS APENAS NA GUIA FLPs) -->
+            <details id="flp-upcoming-details" class="hidden card-clean rounded-2xl px-4 sm:px-5 py-3.5">
+                <summary class="flex items-center justify-between gap-3 text-xs sm:text-sm font-bold text-zinc-200 list-none cursor-pointer">
+                    <span class="inline-flex items-center gap-2">
+                        <i class="fa-regular fa-clock text-cyan-400 text-xs" aria-hidden="true"></i>
+                        <span id="flp-upcoming-label">Ver próximos lançamentos FLP</span>
+                    </span>
+                    <i class="fa-solid fa-chevron-down text-zinc-500 text-xs chevron transition-transform" aria-hidden="true"></i>
+                </summary>
+                <div id="flp-upcoming-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-4 mt-3 border-t border-white/[0.06]"></div>
+            </details>
+
+            <!-- CHAMADA DISCRETA PARA A GUIA FLPs (VISÍVEL NO CATÁLOGO PRINCIPAL) -->
+            <div id="flp-shortcut-note" class="pt-1 flex justify-center sm:justify-start">
+                <button type="button" onclick="setCategory('flp')" class="text-xs font-mono text-zinc-400 hover:text-cyan-300 inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-white/[0.07] hover:border-cyan-500/40 bg-[#0C0E14]/70 transition-colors cursor-pointer">
+                    <i class="fa-regular fa-folder-open text-cyan-400 text-[11px]" aria-hidden="true"></i>
+                    <span>Procurando projetos abertos Hertz Cartel? <strong class="text-cyan-300">Abrir guia FLPs →</strong></span>
+                </button>
+            </div>
         </section>
 
-        <!-- SERVIÇOS 1-A-1 (LIMPO E DIRETO) -->
-        <section id="servicos" class="space-y-6 scroll-mt-20 border-t border-white/[0.07] pt-12">
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-                <div>
-                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Serviços 1-a-1 com Warley Groovibe</h2>
-                    <p class="text-xs sm:text-sm text-zinc-400 mt-1">Direto no seu projeto, sob agenda controlada.</p>
+        <!-- SERVIÇOS 1-A-1 HIGH-TICKET COM WARLEY GROOVIBE -->
+        <section id="servicos" class="space-y-6 scroll-mt-16 border-t border-white/[0.07] pt-12">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div class="space-y-2 max-w-2xl">
+                    <span class="inline-flex items-center gap-2 text-[10px] sm:text-[11px] font-mono uppercase tracking-widest text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 px-3 py-1 rounded-full">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#00FF66]" aria-hidden="true"></span>
+                        Atendimento Direto · Agenda Controlada
+                    </span>
+                    <h2 class="text-xl sm:text-3xl font-black text-white tracking-tight leading-tight">
+                        Serviços 1-a-1 com <span class="text-amber-300">Warley Groovibe</span>
+                    </h2>
+                    <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                        Quer resultado sob medida na sua música? Acompanhamento ao vivo na sua DAW, engenharia de mix/master de pista ou produção completa com sigilo total.
+                    </p>
                 </div>
             </div>
 
-            <div id="services-container" class="grid grid-cols-1 md:grid-cols-3 gap-5"></div>
+            <div id="services-container" class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5"></div>
+
+            <div class="rounded-2xl border border-white/10 bg-[#0C0E14] px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="space-y-0.5">
+                    <p class="text-xs sm:text-sm font-bold text-white">Em dúvida sobre qual serviço faz mais sentido pro seu projeto atual?</p>
+                    <p class="text-xs text-zinc-400">Me mande o link ou prévia da sua track e eu te indico o caminho mais rápido.</p>
+                </div>
+                <a id="services-general-wa" href="#" target="_blank" rel="noopener noreferrer" class="btn-whatsapp min-h-[44px] px-5 py-2.5 rounded-xl text-xs inline-flex items-center justify-center gap-2 shrink-0">
+                    <i class="fa-brands fa-whatsapp text-sm" aria-hidden="true"></i>
+                    <span>FALAR COM WARLEY</span>
+                </a>
+            </div>
         </section>
 
     </main>
 
     <!-- ===================================================== -->
-    <!-- VISÃO 2: MINI PÁGINA DE VENDAS — COMBO VIRADA 2027    -->
     <!-- ===================================================== -->
-    <section id="combo-virada-view" class="hidden flex-grow max-w-4xl w-full mx-auto px-4 sm:px-6 pt-5 pb-16 space-y-14">
+    <!-- VISÃO 2: PÁGINA DE VENDAS — COMBO TECH HOUSE 3 EM 1   -->
+    <!-- ===================================================== -->
+    <section id="combo-tech-house-view" class="hidden flex-grow max-w-4xl w-full mx-auto px-3 sm:px-6 pt-4 pb-28 sm:pb-16 space-y-12 sm:space-y-14">
 
-        <!-- BANNER NO TOPO ABSOLUTO (MOBILE E DESKTOP) -->
+        <!-- AVISO DISCRETO PARA LINKS ANTIGOS (?combo=virada) -->
+        <div id="legacy-virada-notice" class="hidden rounded-xl border border-amber-500/35 bg-amber-500/10 px-4 py-3 text-xs text-amber-200 flex items-start justify-between gap-3">
+            <p class="leading-relaxed">
+                A condição especial de Virada encerrou em 31/12 — confira abaixo a condição oficial atual do <strong class="text-white">Combo Tech House 3 em 1</strong>.
+            </p>
+            <button type="button" onclick="document.getElementById('legacy-virada-notice').classList.add('hidden')" aria-label="Fechar aviso" class="text-amber-300/80 hover:text-white shrink-0 px-1 cursor-pointer">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <!-- TOPO DA PÁGINA DE VENDAS -->
         <div class="space-y-5">
-            <div class="flex items-center justify-between text-xs">
-                <button type="button" onclick="showStoreView()" class="text-zinc-400 hover:text-white inline-flex items-center gap-1.5 cursor-pointer transition-colors">
-                    <i class="fa-solid fa-arrow-left text-[11px]"></i> Vitrine
+            <div class="flex items-center justify-between gap-3 text-xs">
+                <button type="button" onclick="showStoreView()" class="text-zinc-400 hover:text-white inline-flex items-center gap-1.5 cursor-pointer transition-colors whitespace-nowrap">
+                    <i class="fa-solid fa-arrow-left text-[11px]" aria-hidden="true"></i> Voltar para a Vitrine
                 </button>
-                <span class="font-mono text-[11px] text-amber-300">
-                    Encerra em <strong id="combo-cd-top" class="text-white">00d 00h 00m 00s</strong>
+                <span class="font-mono text-[10px] sm:text-[11px] text-amber-300 bg-amber-500/10 border border-amber-500/25 px-2.5 py-1 rounded-full whitespace-nowrap">
+                    24% OFF · R$ 46 de economia
                 </span>
             </div>
 
-            <a href="https://pay.hotmart.com/T109204678C" target="_blank" rel="noopener noreferrer" class="block w-full rounded-2xl overflow-hidden border border-amber-500/35 shadow-2xl shadow-black/80 bg-[#080A0F]">
+            <div class="w-full rounded-2xl overflow-hidden border border-amber-500/35 shadow-2xl shadow-black/80 bg-[#080A0F]">
                 <img
-                    src="assets/img/banner-virada-tech-house.jpg"
-                    alt="Combo Virada 2027 - Aura X + Tools Tech Grooves + Vital Sound Essence"
+                    src="assets/img/combo-tech-house-3em1.jpg"
+                    alt="Combo Tech House 3 em 1 · Studio Groove: Aura X + Tools Tech Grooves Vol. 1 + Vital Sound Essence"
+                    width="1024"
+                    height="686"
                     decoding="async"
-                    onerror="handleImgError(this, 'assets/img/banner-virada-tech-house.jpg')"
-                    class="w-full h-auto block"
+                    onerror="handleImgError(this, 'assets/img/combo-tech-house-3em1.jpg')"
+                    class="w-full aspect-[1024/686] h-auto object-cover block"
                 >
                 <div class="img-fallback hidden py-14 flex-col items-center justify-center text-center text-zinc-500 font-mono text-xs">
                     <i class="fa-solid fa-image text-2xl mb-2"></i>
                     <span>Imagem não encontrada</span>
                     <span class="fallback-path text-[10px] mt-1"></span>
                 </div>
-            </a>
+            </div>
 
-            <!-- COPY ACIMA DA DOBRA: DIRETA, FORTE E SEM ENROLAÇÃO -->
-            <div class="max-w-2xl mx-auto text-center space-y-5 pt-2">
-                <h1 class="text-2xl sm:text-4xl font-black text-white tracking-tight leading-[1.1]">
-                    Pare de perder horas travado no Piano Roll. <span class="text-amber-300">Leve os 3 ativos essenciais por menos que o preço de 2.</span>
+            <!-- COPY ACIMA DA DOBRA -->
+            <div class="max-w-2xl mx-auto text-center space-y-4 pt-1">
+                <h1 class="sales-h1 font-black text-white tracking-tight leading-[1.12]">
+                    Chega de kick sem peso, Piano Roll em branco e timbre plástico. <span class="text-amber-300">Monte sua base sonora de pista em minutos.</span>
                 </h1>
 
                 <p class="text-sm sm:text-base text-zinc-400 leading-relaxed">
-                    Bateria de pista, hooks MIDI no tom certo e 151 presets prontos pro Vital — o fluxo completo para terminar suas tracks em 2027.
+                    Os 3 ativos oficiais que resolvem <strong class="text-zinc-200">pressão de bateria</strong> (TTG Vol. 1 · WAV 24-bit), <strong class="text-zinc-200">ideia de hook MIDI</strong> (Aura X · Windows VST3) e <strong class="text-zinc-200">densidade de timbre</strong> (Vital Sound Essence · 151 presets completos pagos).
                 </p>
 
                 <div class="flex flex-wrap items-baseline justify-center gap-x-3 gap-y-1 font-mono pt-1">
                     <span class="text-sm text-zinc-500 line-through">R$ 193,00</span>
-                    <span class="text-4xl font-black text-white">R$ 119,90</span>
-                    <span class="text-xs sm:text-sm text-amber-300">ou 12x de R$ 12,40</span>
+                    <span class="text-3xl sm:text-4xl font-black text-white">R$ 147,00</span>
+                    <span class="text-xs sm:text-sm text-amber-300">à vista ou 12x de R$ 15,20</span>
                 </div>
 
                 <div class="pt-1">
-                    <a href="https://pay.hotmart.com/T109204678C" target="_blank" rel="noopener noreferrer" class="btn-primary w-full sm:w-auto px-10 py-4 rounded-xl text-sm sm:text-base inline-flex items-center justify-center gap-2.5">
-                        <i class="fa-solid fa-bolt"></i>
-                        <span>GARANTIR OS 3 ATIVOS AGORA</span>
+                    <a href="https://pay.hotmart.com/T109204678C" target="_blank" rel="noopener noreferrer" class="btn-primary w-full sm:w-auto min-h-[54px] px-8 sm:px-10 py-4 rounded-xl text-sm sm:text-base inline-flex items-center justify-center gap-2.5">
+                        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                        <span>GARANTIR COMBO TECH HOUSE 3 EM 1</span>
                     </a>
                 </div>
 
                 <p class="text-[11px] font-mono text-zinc-500">
-                    Economia real de R$ 73,10 · Acesso imediato · 7 dias de garantia Hotmart
+                    Economia real de R$ 46,00 (24% OFF) · Acesso imediato · 7 dias de garantia Hotmart
                 </p>
             </div>
         </div>
 
-        <!-- OS 3 ATIVOS EM 3 PASSOS (SEM TEXTÃO) -->
-        <div class="space-y-5 border-t border-white/[0.07] pt-10">
+        <!-- FLUXO EM 3 PASSOS (RESUMO RÁPIDO PARA CELULAR) -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 border-t border-white/[0.07] pt-8">
+            <div class="bg-[#0C0E14] border border-white/[0.07] rounded-xl p-4 space-y-1">
+                <span class="text-[10px] font-mono text-amber-400 font-bold tracking-wider">01 · PRESSÃO NA BATERIA</span>
+                <p class="text-xs text-zinc-300 leading-relaxed">Fim do kick frouxo: samples e top loops em WAV 24-bit com sub alinhado que já entram batendo forte.</p>
+            </div>
+            <div class="bg-[#0C0E14] border border-white/[0.07] rounded-xl p-4 space-y-1">
+                <span class="text-[10px] font-mono text-cyan-400 font-bold tracking-wider">02 · HOOK NO TOM EM 1 CLIQUE</span>
+                <p class="text-xs text-zinc-300 leading-relaxed">Fim do Piano Roll em branco: gere melodias MIDI na escala certa com o Aura X (Windows VST3).</p>
+            </div>
+            <div class="bg-[#0C0E14] border border-white/[0.07] rounded-xl p-4 space-y-1">
+                <span class="text-[10px] font-mono text-[#00FF66] font-bold tracking-wider">03 · TIMBRE DE GRAVADORA</span>
+                <p class="text-xs text-zinc-300 leading-relaxed">Fim do som fino: vista o MIDI com os 151 presets pagos de bass, lead, pluck e FX pro Vital.</p>
+            </div>
+        </div>
+
+        <!-- EXATAMENTE O QUE VEM DENTRO DO COMBO -->
+        <div class="space-y-6 border-t border-white/[0.07] pt-10">
             <div class="text-center space-y-1">
-                <span class="text-[11px] font-mono uppercase tracking-widest text-amber-400">O que você baixa hoje</span>
-                <h2 class="text-xl sm:text-2xl font-black text-white">3 ferramentas. Do primeiro kick ao drop pronto.</h2>
+                <span class="text-[11px] font-mono uppercase tracking-widest text-amber-400">Conteúdo Completo</span>
+                <h2 class="text-xl sm:text-2xl font-black text-white">Exatamente o que vem dentro do Combo</h2>
+                <p class="text-xs sm:text-sm text-zinc-400">3 produtos oficiais completos do Studio Groove, organizados em módulos na Hotmart.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                <article class="card-clean rounded-2xl p-5 space-y-3">
+                <article class="card-clean rounded-2xl p-4 sm:p-5 flex flex-col gap-3.5">
                     <div class="aspect-square rounded-xl overflow-hidden bg-[#07090D] border border-white/[0.06]">
                         <img src="assets/img/ttg.jpg" alt="Pack TTG Vol. 1" loading="lazy" decoding="async" class="w-full h-full object-cover">
                     </div>
                     <div class="flex items-center justify-between text-[11px] font-mono">
                         <span class="text-amber-400 font-bold">01 · BATERIA</span>
-                        <span class="text-zinc-500 line-through">R$ 67</span>
+                        <span class="text-zinc-500 line-through">R$ 67,00</span>
                     </div>
-                    <h3 class="text-base font-extrabold text-white">Tools Tech Grooves Vol. 1</h3>
-                    <p class="text-xs text-zinc-400 leading-relaxed">
-                        Kicks calibrados, claps e top loops em WAV 24-bit prontos para dar peso imediato de pista.
-                    </p>
+                    <h3 class="text-base font-extrabold text-white leading-snug">Tools Tech Grooves (TTG) Vol. 1</h3>
+                    <ul class="space-y-1.5 text-xs text-zinc-300 flex-grow">
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#00FF66] mt-0.5 text-[10px]" aria-hidden="true"></i><span>Kicks, claps, snares e top loops calibrados de pista</span></li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#00FF66] mt-0.5 text-[10px]" aria-hidden="true"></i><span>WAV 24-bit universal (FL, Ableton, Logic etc.)</span></li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#00FF66] mt-0.5 text-[10px]" aria-hidden="true"></i><span>100% Royalties Free para lançar</span></li>
+                    </ul>
                     <div id="combo-ttg-audio-slot" class="pt-1"></div>
                 </article>
 
-                <article class="card-clean rounded-2xl p-5 space-y-3">
+                <article class="card-clean rounded-2xl p-4 sm:p-5 flex flex-col gap-3.5">
                     <div class="aspect-square rounded-xl overflow-hidden bg-[#07090D] border border-white/[0.06]">
                         <img src="assets/img/AURA-X_capa.jpg" alt="Aura X" loading="lazy" decoding="async" class="w-full h-full object-cover">
                     </div>
                     <div class="flex items-center justify-between text-[11px] font-mono">
                         <span class="text-cyan-400 font-bold">02 · MELODIA MIDI</span>
-                        <span class="text-zinc-500 line-through">R$ 67</span>
+                        <span class="text-zinc-500 line-through">R$ 67,00</span>
                     </div>
-                    <h3 class="text-base font-extrabold text-white">Aura X (Plugin VST3)</h3>
-                    <p class="text-xs text-zinc-400 leading-relaxed">
-                        Gera hooks e melodias na escala certa com 1 clique. Arraste o MIDI pro Piano Roll e edite do seu jeito.
-                    </p>
+                    <h3 class="text-base font-extrabold text-white leading-snug">Aura X (Plugin Windows VST3)</h3>
+                    <ul class="space-y-1.5 text-xs text-zinc-300 flex-grow">
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#00FF66] mt-0.5 text-[10px]" aria-hidden="true"></i><span>Gera hooks e melodias na escala certa com 1 clique</span></li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#00FF66] mt-0.5 text-[10px]" aria-hidden="true"></i><span>Arraste o MIDI 100% editável pro Piano Roll</span></li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#00FF66] mt-0.5 text-[10px]" aria-hidden="true"></i><span>Compatibilidade: <strong>Windows VST3</strong></span></li>
+                    </ul>
                 </article>
 
-                <article class="card-clean rounded-2xl p-5 space-y-3">
+                <article class="card-clean rounded-2xl p-4 sm:p-5 flex flex-col gap-3.5">
                     <div class="aspect-square rounded-xl overflow-hidden bg-[#07090D] border border-white/[0.06]">
                         <img src="assets/img/vse.jpg" alt="Vital Sound Essence" loading="lazy" decoding="async" class="w-full h-full object-cover">
                     </div>
                     <div class="flex items-center justify-between text-[11px] font-mono">
                         <span class="text-[#00FF66] font-bold">03 · TIMBRES</span>
-                        <span class="text-zinc-500 line-through">R$ 59</span>
+                        <span class="text-zinc-500 line-through">R$ 59,00</span>
                     </div>
-                    <h3 class="text-base font-extrabold text-white">Vital Sound Essence (151 Presets)</h3>
-                    <p class="text-xs text-zinc-400 leading-relaxed">
-                        Bass, leads, plucks e FX com macros mapeados para Tech House. Roda no Vital 100% gratuito.
-                    </p>
+                    <h3 class="text-base font-extrabold text-white leading-snug">Vital Sound Essence (151 Presets Completos)</h3>
+                    <ul class="space-y-1.5 text-xs text-zinc-300 flex-grow">
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#00FF66] mt-0.5 text-[10px]" aria-hidden="true"></i><span>Produto completo pago (valor avulso R$ 59,00)</span></li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#00FF66] mt-0.5 text-[10px]" aria-hidden="true"></i><span>151 presets: bass, leads, plucks e synth FX</span></li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#00FF66] mt-0.5 text-[10px]" aria-hidden="true"></i><span>Macros mapeados para o sintetizador Vital</span></li>
+                    </ul>
                 </article>
             </div>
         </div>
 
         <!-- FECHAMENTO DE PREÇO (MATEMÁTICA INSTANTÂNEA) -->
-        <div class="card-combo rounded-2xl p-6 sm:p-10 text-center space-y-6">
+        <div class="card-combo rounded-2xl p-5 sm:p-10 text-center space-y-5 sm:space-y-6">
             <div class="space-y-2 max-w-lg mx-auto">
                 <p class="text-xs font-mono text-zinc-400">
-                    Aura X (R$ 67) + TTG (R$ 67) + VSE (R$ 59) = <span class="line-through">R$ 193,00</span>
+                    Aura X (R$ 67,00) + TTG Vol. 1 (R$ 67,00) + Vital Sound Essence (R$ 59,00) = <span class="line-through">R$ 193,00</span>
                 </p>
                 <h2 class="text-2xl sm:text-3xl font-black text-white">
-                    Leve os 3 juntos por <span class="text-amber-300">R$ 119,90</span>
+                    Leve os 3 juntos por <span class="text-amber-300">R$ 147,00</span>
                 </h2>
                 <p class="text-xs sm:text-sm text-zinc-300">
-                    Na prática, você paga menos que os dois primeiros e leva os <strong class="text-white">151 presets do Vital de bônus</strong>.
+                    Inclui os 3 produtos completos oficiais do Studio Groove — incluindo o <strong class="text-white">Vital Sound Essence — 151 presets completos (valor avulso R$ 59,00)</strong>, produto pago incluso no combo — com <strong class="text-white">R$ 46,00 de economia (24% OFF)</strong>.
                 </p>
             </div>
 
             <div class="space-y-3">
-                <a href="https://pay.hotmart.com/T109204678C" target="_blank" rel="noopener noreferrer" class="btn-primary w-full sm:w-auto px-10 py-4 rounded-xl text-sm sm:text-base inline-flex items-center justify-center gap-2.5">
-                    <i class="fa-solid fa-lock"></i>
-                    <span>GARANTIR AGORA · 12x DE R$ 12,40</span>
+                <a href="https://pay.hotmart.com/T109204678C" target="_blank" rel="noopener noreferrer" class="btn-primary w-full sm:w-auto min-h-[54px] px-8 sm:px-10 py-4 rounded-xl text-sm sm:text-base inline-flex items-center justify-center gap-2.5">
+                    <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                    <span>GARANTIR AGORA · 12x DE R$ 15,20</span>
                 </a>
                 <p class="text-[11px] font-mono text-zinc-400">
-                    Condição válida até 31/12 às 23h59 (<span id="combo-cd-bottom" class="text-amber-300">00d 00h 00m 00s</span>) · Garantia incondicional de 7 dias
+                    R$ 147,00 à vista ou 12x de R$ 15,20 · Acesso imediato · Garantia incondicional de 7 dias
                 </p>
             </div>
         </div>
 
-        <!-- 3 DÚVIDAS RÁPIDAS (RECOLHIDAS POR PADRÃO PARA MANTER LEVE) -->
+        <!-- 3 DÚVIDAS RÁPIDAS -->
         <div class="space-y-2.5 max-w-2xl mx-auto">
-            <details class="card-clean rounded-xl px-5 py-3.5 cursor-pointer">
-                <summary class="flex items-center justify-between text-xs sm:text-sm font-bold text-white list-none">
-                    <span>Funciona no FL Studio, Ableton e Vital gratuito?</span>
-                    <i class="fa-solid fa-chevron-down text-zinc-500 text-xs chevron transition-transform"></i>
+            <details class="card-clean rounded-xl px-4 sm:px-5 py-3.5 cursor-pointer">
+                <summary class="flex items-center justify-between gap-3 text-xs sm:text-sm font-bold text-white list-none">
+                    <span>Funciona no FL Studio, Ableton e no sintetizador Vital?</span>
+                    <i class="fa-solid fa-chevron-down text-zinc-500 text-xs chevron transition-transform shrink-0" aria-hidden="true"></i>
                 </summary>
                 <p class="text-xs text-zinc-400 leading-relaxed mt-3 pt-3 border-t border-white/[0.06]">
-                    Sim. O Aura X roda em DAWs com suporte VST3 (FL Studio, Ableton etc.), o Pack TTG vem em WAV 24-bit universal e os 151 presets do VSE funcionam na versão gratuita do Vital.
+                    Sim. O Aura X roda no Windows em DAWs com suporte a VST3 (FL Studio, Ableton etc.), o Pack TTG Vol. 1 vem em WAV 24-bit universal e o Vital Sound Essence (151 presets completos pagos, valor avulso R$ 59,00) funciona no sintetizador Vital.
                 </p>
             </details>
 
-            <details class="card-clean rounded-xl px-5 py-3.5 cursor-pointer">
-                <summary class="flex items-center justify-between text-xs sm:text-sm font-bold text-white list-none">
+            <details class="card-clean rounded-xl px-4 sm:px-5 py-3.5 cursor-pointer">
+                <summary class="flex items-center justify-between gap-3 text-xs sm:text-sm font-bold text-white list-none">
                     <span>Posso lançar minhas músicas com esses sons?</span>
-                    <i class="fa-solid fa-chevron-down text-zinc-500 text-xs chevron transition-transform"></i>
+                    <i class="fa-solid fa-chevron-down text-zinc-500 text-xs chevron transition-transform shrink-0" aria-hidden="true"></i>
                 </summary>
                 <p class="text-xs text-zinc-400 leading-relaxed mt-3 pt-3 border-t border-white/[0.06]">
                     Sim, tudo é 100% Royalties Free para lançar no Spotify, Beatport e gravadoras.
                 </p>
             </details>
 
-            <details class="card-clean rounded-xl px-5 py-3.5 cursor-pointer">
-                <summary class="flex items-center justify-between text-xs sm:text-sm font-bold text-white list-none">
+            <details class="card-clean rounded-xl px-4 sm:px-5 py-3.5 cursor-pointer">
+                <summary class="flex items-center justify-between gap-3 text-xs sm:text-sm font-bold text-white list-none">
                     <span>Como recebo o acesso e como funciona a garantia?</span>
-                    <i class="fa-solid fa-chevron-down text-zinc-500 text-xs chevron transition-transform"></i>
+                    <i class="fa-solid fa-chevron-down text-zinc-500 text-xs chevron transition-transform shrink-0" aria-hidden="true"></i>
                 </summary>
                 <p class="text-xs text-zinc-400 leading-relaxed mt-3 pt-3 border-t border-white/[0.06]">
                     Liberação imediata no e-mail pela Área de Membros da Hotmart (3 módulos organizados) com 7 dias de garantia incondicional.
                 </p>
             </details>
+        </div>
+
+        <!-- BARRA INFERIOR FIXA (APENAS MOBILE) -->
+        <div class="sm:hidden fixed inset-x-0 bottom-0 z-40 bg-[#07090E]/96 backdrop-blur-md border-t border-amber-500/25 mobile-sticky-bar pt-2.5">
+            <div class="flex items-center justify-between gap-3">
+                <div class="leading-tight font-mono">
+                    <span class="text-[10px] text-zinc-500 line-through block">R$ 193,00</span>
+                    <span class="text-base font-black text-white">R$ 147,00</span>
+                    <span class="text-[10px] text-amber-300 block">12x R$ 15,20</span>
+                </div>
+                <a href="https://pay.hotmart.com/T109204678C" target="_blank" rel="noopener noreferrer" class="btn-primary min-h-[46px] px-5 py-2.5 rounded-xl text-xs inline-flex items-center justify-center gap-1.5 shrink-0">
+                    <i class="fa-solid fa-lock text-[10px]" aria-hidden="true"></i>
+                    <span>GARANTIR AGORA</span>
+                </a>
+            </div>
         </div>
     </section>
 
@@ -567,10 +762,10 @@
     </section>
 
     <!-- MODAL DE DETALHES (PRODUTOS INDIVIDUAIS) -->
-    <div id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" onclick="if(event.target === this) closeModal()" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm hidden">
-        <div class="bg-[#0C0E14] w-full max-w-xl rounded-2xl border border-white/15 p-6 relative space-y-5 max-h-[90vh] overflow-y-auto shadow-2xl">
-            <button onclick="closeModal()" aria-label="Fechar" class="absolute top-4 right-4 text-zinc-400 hover:text-white w-9 h-9 rounded-full bg-white/5 hover:bg-white/10 flex items-center justify-center cursor-pointer">
-                <i class="fa-solid fa-xmark"></i>
+    <div id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" onclick="if(event.target === this) closeModal()" class="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/80 backdrop-blur-sm hidden">
+        <div class="bg-[#0C0E14] w-full max-w-xl rounded-2xl border border-white/15 p-5 sm:p-6 relative space-y-5 max-h-[90dvh] overflow-y-auto shadow-2xl">
+            <button type="button" onclick="closeModal()" aria-label="Fechar" class="absolute top-3 right-3 text-zinc-400 hover:text-white w-11 h-11 rounded-full bg-white/5 hover:bg-white/10 flex items-center justify-center cursor-pointer">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
             </button>
 
             <div class="flex flex-col sm:flex-row gap-5 items-start sm:items-center pr-8">
@@ -610,37 +805,36 @@
 
     <script>
         const WHATSAPP_NUMBER = "5511973247616";
-        const VIRADA_DEADLINE = new Date("2026-12-31T23:59:59-03:00").getTime();
 
         const CATEGORIES = [
-            { id: "all", label: "Todos" },
-            { id: "combos", label: "Combo 38% OFF" },
+            { id: "all", label: "Destaques" },
+            { id: "combos", label: "Combo 24% OFF" },
             { id: "plugins", label: "Plugins MIDI" },
             { id: "packs", label: "Packs & Presets" },
             { id: "cursos", label: "Cursos" },
-            { id: "flp", label: "FLPs" }
+            { id: "flp", label: "FLPs (5)" }
         ];
 
         const products = [
             {
-                id: "combo-virada",
+                id: "combo-tech-house",
                 group: "combos",
                 type: "combo",
                 isComboPage: true,
                 isLocked: false,
-                category: "Combo 3 em 1 · 38% OFF",
-                title: "Combo Virada 2027 (Aura X + TTG + VSE)",
+                category: "Combo 3 em 1 · 24% OFF",
+                title: "Combo Tech House 3 em 1 (Aura X + TTG + VSE)",
                 oldPrice: "R$ 193,00",
-                price: "R$ 119,90",
-                imageUrl: "assets/img/combo-da-virada01-ttg-vse-aura-x.jpg",
-                headline: "Bateria de pista, hooks MIDI em 1 clique e 151 presets pro Vital por menos que o preço de 2.",
-                fullDesc: "Leve os 3 ativos oficiais do Studio Groove juntos com R$ 73,10 de economia até 31/12.",
+                price: "R$ 147,00",
+                imageUrl: "assets/img/combo-tech-house-3em1.jpg",
+                headline: "Fim do kick sem peso, do Piano Roll em branco e do timbre plástico: bateria WAV 24-bit, hooks MIDI e 151 presets pagos pro Vital.",
+                fullDesc: "O arsenal sonoro oficial do Studio Groove para dar pressão imediata na bateria, gerar hooks MIDI na escala certa (Windows VST3) e vestir sua ideia com 151 timbres comerciais — por R$ 147,00 à vista ou 12x de R$ 15,20 (R$ 46,00 de economia).",
                 benefits: [
-                    "Aura X (R$ 67) — Melodias e hooks MIDI no tom",
-                    "Pack TTG Vol. 1 (R$ 67) — Bateria WAV 24-bit calibrada",
-                    "Vital Sound Essence (R$ 59) — 151 presets pro Vital gratuito"
+                    "Aura X (valor avulso R$ 67,00) — Melodias e hooks MIDI no tom (Windows VST3)",
+                    "Pack TTG Vol. 1 (valor avulso R$ 67,00) — Bateria WAV 24-bit calibrada",
+                    "Vital Sound Essence (valor avulso R$ 59,00) — 151 presets completos pagos para Vital"
                 ],
-                keywords: ["combo", "virada", "black", "aura x", "ttg", "vse", "vital"],
+                keywords: ["combo", "tech house", "kit", "3 em 1", "aura x", "ttg", "vse", "vital"],
                 hotmartUrl: "https://pay.hotmart.com/T109204678C"
             },
             {
@@ -648,18 +842,18 @@
                 group: "plugins",
                 type: "prod",
                 isLocked: false,
-                category: "Plugin MIDI / VST3",
+                category: "Plugin MIDI · Windows VST3",
                 title: "AURA X — Gerador de Melodias & Hooks",
                 price: "R$ 67,00",
                 imageUrl: "assets/img/AURA-X_capa.jpg",
-                headline: "Gere hooks e melodias MIDI na escala certa com 1 clique e arraste pro Piano Roll.",
-                fullDesc: "O Aura X acelera a criação de melodias e hooks de Tech House usando o motor Pythagoras. Arraste o MIDI direto pro Vital, Serum ou nativos e edite cada nota.",
+                headline: "Destrave hooks e melodias de Tech House na escala certa em 1 clique — sem depender de teoria musical.",
+                fullDesc: "Plugin Windows VST3 com o motor Pythagoras: gere ideias melódicas no tom da sua track em segundos, arraste o MIDI 100% editável pro Piano Roll (Vital, Serum ou nativos) e teste variações rápidas.",
                 benefits: [
+                    "Compatível com Windows (VST3)",
                     "Geração inteligente de hooks na escala certa",
-                    "Histórico de variações para testar ideias em segundos",
                     "MIDI 100% editável em qualquer synth"
                 ],
-                keywords: ["aurax", "aura x", "melodia", "midi", "vst", "plugin"],
+                keywords: ["aurax", "aura x", "melodia", "midi", "vst", "vst3", "windows", "plugin"],
                 hotmartUrl: "https://uxfpwl.s.gy/Aura-x"
             },
             {
@@ -671,8 +865,8 @@
                 title: "MAD BASS — Gerador de Basslines MIDI",
                 price: "R$ 49,90",
                 imageUrl: "assets/img/MADBASS.jpg",
-                headline: "Crie linhas de baixo marcantes de Tech House sem travar no Piano Roll.",
-                fullDesc: "Gere variações de groove na escala certa e arraste o MIDI direto pra sua DAW mantendo controle total do timbre.",
+                headline: "Gere basslines MIDI com balanço real de pista no tom da sua track e arraste direto pro Piano Roll.",
+                fullDesc: "Complemento focado em low-end groovado de Tech House: crie variações rítmicas e melódicas de baixo na escala certa mantendo controle total das notas e do timbre.",
                 benefits: [
                     "Basslines MIDI focadas em Tech House",
                     "Variações rápidas de groove no tom",
@@ -692,8 +886,8 @@
                 imageUrl: "assets/img/ttg.jpg",
                 audioDemoUrl: "assets/audio/TTG-DEMO%20FULL.mp3",
                 audioDemoLabel: "Ouvir demo real (TTG)",
-                headline: "Kicks com sub alinhado, claps e top loops validados em pista.",
-                fullDesc: "Timbres encorpados em WAV 24-bit para arrastar direto no FL Studio e ganhar pressão desde o primeiro beat.",
+                headline: "Pare de garimpar sample fraco: kicks com sub alinhado, claps e top loops WAV 24-bit validados em pista.",
+                fullDesc: "Bateria pronta para soar grande desde o primeiro compasso: timbres limpos, encorpados e 100% Royalties Free em WAV 24-bit para arrastar na DAW sem empilhar plugins pra tentar dar peso.",
                 benefits: [
                     "Kicks, claps, snares e top loops em WAV 24-bit",
                     "Validados em sound systems de pista",
@@ -711,12 +905,12 @@
                 title: "Vital Sound Essence (VSE)",
                 price: "R$ 59,00",
                 imageUrl: "assets/img/vse.jpg",
-                headline: "151 timbres prontos de Tech House com macros mapeados pro Vital gratuito.",
-                fullDesc: "Bass, Lead, Pluck e Synth FX com densidade de pista, limpos na mixagem e compatíveis com a versão gratuita do Vital.",
+                headline: "Transforme qualquer MIDI em som de gravadora com 151 presets completos pagos e macros mapeados pro Vital.",
+                fullDesc: "Produto completo pago (valor avulso R$ 59,00): basslines densas, leads cortantes, plucks e synth FX prontos para Tech House no sintetizador Vital, sem perder horas programando oscilador do zero.",
                 benefits: [
-                    "151 presets prontos para Tech House",
+                    "151 presets completos pagos para Tech House",
                     "Macros mapeados para modulação rápida",
-                    "Funciona no Vital gratuito"
+                    "Compatível com o sintetizador Vital"
                 ],
                 keywords: ["vse", "vital", "presets", "151", "synth"],
                 hotmartUrl: "https://pay.hotmart.com/J79242280M?off=tk67n165"
@@ -726,18 +920,18 @@
                 group: "cursos",
                 type: "prod",
                 isLocked: false,
-                category: "Método de Arranjo",
+                category: "Metodologia de Finalização",
                 title: "Desafio Destravando Tracks",
                 price: "R$ 97,00",
                 imageUrl: "assets/img/destravando.jpg",
-                headline: "O passo a passo em 4 fases para sair do loop de 8 compassos e finalizar tracks.",
-                fullDesc: "Estrutura visual de arranjo, transições e automações para transformar ideias paradas em faixas completas.",
+                headline: "Tem uma boa ideia de 8 compassos mas trava na hora de expandir? O método em 4 fases para estruturar e finalizar a track.",
+                fullDesc: "Ter bons timbres não basta se o projeto morre no loop. Aprenda o mapa prático de arranjo, tensão de break, transições e progressão para transformar boas ideias em faixas completas do início ao fim.",
                 benefits: [
-                    "Estrutura testada para arranjos de E-Music",
-                    "Transições e construção de tensão no break",
-                    "Acesso imediato às aulas"
+                    "Método em 4 fases para sair do loop de 8 compassos",
+                    "Construção prática de intro, break, build-up e drops",
+                    "Transições e automações que mantêm a pista presa"
                 ],
-                keywords: ["destravando", "desafio", "arranjo", "curso"],
+                keywords: ["destravando", "desafio", "arranjo", "loop", "finalizar", "curso"],
                 hotmartUrl: "https://pay.hotmart.com/Y101860508S"
             },
             {
@@ -745,18 +939,18 @@
                 group: "cursos",
                 type: "prod",
                 isLocked: false,
-                category: "Formação Completa",
+                category: "Formação Completa · FL Studio",
                 title: "Dominando FL para E-Music",
                 price: "R$ 297,00",
                 imageUrl: "assets/img/dominando-fl.jpg",
-                headline: "Do zero ao avançado no FL Studio: síntese, mixagem e master comercial.",
-                fullDesc: "Domine roteamento de mixer, compressão paralela, fase e masterização para enviar faixas prontas a gravadoras.",
+                headline: "Domine o FL Studio de ponta a ponta para música eletrônica: workflow rápido, síntese, mixagem limpa e master comercial.",
+                fullDesc: "A formação completa para ter autonomia total dentro do FL Studio: organização de sessão, síntese sonora, roteamento de mixer, controle de fase/sub-grave, compressão paralela e masterização pronta para gravadoras.",
                 benefits: [
-                    "Módulos completos do básico ao avançado",
-                    "Mixagem e masterização focadas em pista",
+                    "Domínio completo do FL Studio do zero ao avançado",
+                    "Mixagem de low-end e masterização focadas em pista",
                     "Certificado de conclusão"
                 ],
-                keywords: ["dominando", "fl studio", "curso", "mixagem"],
+                keywords: ["dominando", "fl studio", "curso", "mixagem", "master"],
                 hotmartUrl: "https://pay.hotmart.com/L96829128U?off=eg0zhrd9"
             },
             {
@@ -885,36 +1079,75 @@
             {
                 id: "mentoria",
                 viewId: "mentoria-view",
+                cardClass: "service-card-cyan",
+                icon: "fa-solid fa-sliders",
+                iconBg: "bg-cyan-400/15 border-cyan-400/40 text-cyan-300",
+                badge: "MAIS PROCURADO",
+                badgeClass: "bg-cyan-400/15 text-cyan-200 border-cyan-400/35",
                 color: "text-cyan-300",
+                btnClass: "border-cyan-400/40 bg-cyan-400/12 text-cyan-200 group-hover:bg-cyan-400 group-hover:text-slate-950",
+                ctaLabel: "Ver detalhes e agendar",
                 tag: "~2h30 ao vivo · Meet ou Teams",
                 title: "Mentoria 1-a-1",
+                priceLabel: "Sessão completa",
                 price: "R$ 400",
-                desc: "Abrimos o seu projeto ao vivo para destravar groove, low-end, arranjo e mix.",
+                desc: "Abrimos o seu projeto ao vivo para destravar groove, low-end, arranjo e decisões reais de mix.",
+                bullets: [
+                    "Diagnóstico prático direto na sua sessão",
+                    "Ajuste de kick, sub-grave, timbres e estrutura",
+                    "Plano claro para finalizar suas próximas tracks"
+                ],
                 contactMessage: "Fala Warley Groovibe! Tenho interesse na Mentoria 1 a 1 (~2h30 no Google Meet / Teams) a partir de R$ 400. Quais horários você tem disponíveis?"
             },
             {
                 id: "mixmaster",
                 viewId: "mixmaster-view",
+                cardClass: "service-card-green",
+                icon: "fa-solid fa-wave-square",
+                iconBg: "bg-[#00FF66]/15 border-[#00FF66]/40 text-[#00FF66]",
+                badge: "PADRÃO CLUB",
+                badgeClass: "bg-[#00FF66]/12 text-emerald-200 border-[#00FF66]/35",
                 color: "text-[#00FF66]",
+                btnClass: "border-[#00FF66]/40 bg-[#00FF66]/12 text-emerald-200 group-hover:bg-[#00FF66] group-hover:text-slate-950",
+                ctaLabel: "Ver detalhes e orçar",
                 tag: "Entrega em até 4 dias · 2–3 revisões",
-                title: "Mix & Master",
+                title: "Mix & Master de Pista",
+                priceLabel: "Investimento",
                 price: "A partir de R$ 300",
-                desc: "Sua track equilibrada no sub-grave e pronta para competir na pista.",
+                desc: "Sua track batendo firme no sound system, com grave alinhado e master competitiva para lançamento.",
+                bullets: [
+                    "Equilíbrio cirúrgico entre kick e sub-bass",
+                    "Master pronta para Spotify, Beatport e pista",
+                    "2 a 3 rodadas de revisão inclusas"
+                ],
                 contactMessage: "Fala Warley Groovibe! Quero fazer um orçamento de Mixagem e Masterização (a partir de R$ 300, entrega em até 4 dias) para uma track minha."
             },
             {
                 id: "ghost",
                 viewId: "ghost-view",
+                cardClass: "service-card-orange",
+                icon: "fa-solid fa-compact-disc",
+                iconBg: "bg-[#FF6600]/15 border-[#FF6600]/40 text-[#FF6600]",
+                badge: "100% SIGILO",
+                badgeClass: "bg-[#FF6600]/15 text-orange-200 border-[#FF6600]/35",
                 color: "text-[#FF6600]",
-                tag: "Entrega em até 8 dias · Sigilo total",
+                btnClass: "border-[#FF6600]/45 bg-[#FF6600]/14 text-orange-200 group-hover:bg-[#FF6600] group-hover:text-slate-950",
+                ctaLabel: "Alinhar briefing",
+                tag: "Entrega em até 8 dias · Direitos seus",
                 title: "Ghost Producer",
+                priceLabel: "Produção exclusiva",
                 price: "A partir de R$ 600",
-                desc: "Faixa exclusiva do zero sob medida para o seu projeto artístico.",
+                desc: "Faixa inédita produzida do zero nas suas referências de Tech House, House ou Deep Tech.",
+                bullets: [
+                    "Produção completa sob medida pro seu estilo",
+                    "Entrega de Master, Premaster e Stems WAV",
+                    "Sigilo absoluto + 2 a 3 revisões inclusas"
+                ],
                 contactMessage: "Fala Warley Groovibe! Tenho interesse no serviço de Ghost Producer (a partir de R$ 600, entrega em até 8 dias) e quero alinhar um briefing."
             }
         ];
 
-        const ALL_VIEW_IDS = ["store-view", "combo-virada-view", "mentoria-view", "mixmaster-view", "ghost-view"];
+        const ALL_VIEW_IDS = ["store-view", "combo-tech-house-view", "mentoria-view", "mixmaster-view", "ghost-view"];
         let activeCategory = "all";
         let playingProductId = null;
         const audioEl = document.getElementById('global-audio');
@@ -928,6 +1161,10 @@
                 const el = document.getElementById(`${s.id}-cta-top`);
                 if (el) el.href = getWhatsAppUrl(s.contactMessage);
             });
+            const generalWa = document.getElementById('services-general-wa');
+            if (generalWa) {
+                generalWa.href = getWhatsAppUrl("Fala Warley Groovibe! Vim pela Vitrine do Studio Groove e quero saber qual serviço 1-a-1 (Mentoria, Mix/Master ou Ghost) faz mais sentido pro meu projeto atual.");
+            }
         }
 
         function hideAllViews() {
@@ -937,10 +1174,19 @@
             });
         }
 
-        function openComboPage() {
+        function openComboPage(options = {}) {
             closeModal();
             hideAllViews();
-            document.getElementById('combo-virada-view').classList.remove('hidden');
+            document.getElementById('combo-tech-house-view').classList.remove('hidden');
+
+            const notice = document.getElementById('legacy-virada-notice');
+            if (notice) {
+                if (options.fromLegacyVirada === true) {
+                    notice.classList.remove('hidden');
+                } else {
+                    notice.classList.add('hidden');
+                }
+            }
 
             const ttg = products.find(p => p.id === 'ttg');
             const slot = document.getElementById('combo-ttg-audio-slot');
@@ -953,7 +1199,7 @@
             try {
                 const url = new URL(window.location.href);
                 url.searchParams.delete('serv');
-                url.searchParams.set('combo', 'virada');
+                url.searchParams.set('combo', options.paramValue || 'tech-house');
                 window.history.replaceState({}, '', url);
             } catch (_) {}
         }
@@ -975,6 +1221,11 @@
             } catch (_) {}
         }
 
+        function openCatalogTab(categoryId = 'all') {
+            setCategory(categoryId, { updateUrl: true });
+            showStoreView('catalogo');
+        }
+
         function showStoreView(sectionId = null) {
             hideAllViews();
             document.getElementById('store-view').classList.remove('hidden');
@@ -983,6 +1234,11 @@
                 const url = new URL(window.location.href);
                 url.searchParams.delete('serv');
                 url.searchParams.delete('combo');
+                if (activeCategory === 'flp') {
+                    url.searchParams.set('tab', 'flp');
+                } else {
+                    url.searchParams.delete('tab');
+                }
                 window.history.replaceState({}, '', url);
             } catch (_) {}
 
@@ -1103,26 +1359,8 @@
         audioEl.addEventListener('play', syncAudioUI);
         audioEl.addEventListener('ended', () => { audioEl.currentTime = 0; syncAudioUI(); });
 
-        function updateCountdown() {
-            const diff = Math.max(0, VIRADA_DEADLINE - Date.now());
-            const pad = n => String(n).padStart(2, '0');
-            const d = Math.floor(diff / 86400000);
-            const h = Math.floor((diff / 3600000) % 24);
-            const m = Math.floor((diff / 60000) % 60);
-            const s = Math.floor((diff / 1000) % 60);
-
-            const full = diff > 0 ? `${pad(d)}d ${pad(h)}h ${pad(m)}m ${pad(s)}s` : "ENCERRADO";
-            const short = diff > 0 ? `${pad(d)}d ${pad(h)}h ${pad(m)}m` : "ENCERRADO";
-
-            const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
-            setTxt('nav-countdown', short);
-            setTxt('hero-countdown', full);
-            setTxt('combo-cd-top', full);
-            setTxt('combo-cd-bottom', full);
-        }
-
         function renderChameleonHero(product) {
-            document.getElementById('virada-top-hero').classList.add('hidden');
+            document.getElementById('combo-top-hero').classList.add('hidden');
             document.getElementById('chameleon-hero').classList.remove('hidden');
 
             const img = document.getElementById('cham-image');
@@ -1150,30 +1388,137 @@
         function renderCategories() {
             const container = document.getElementById('category-filters');
             container.innerHTML = CATEGORIES.map(cat => {
-                const active = activeCategory === cat.id ? 'chip-active' : 'chip';
-                return `<button type="button" onclick="setCategory('${cat.id}')" class="${active} px-3.5 py-1.5 rounded-full text-xs font-medium cursor-pointer">${cat.label}</button>`;
+                const isSelected = activeCategory === cat.id;
+                const isFlp = cat.id === 'flp';
+                const icon = isFlp ? '<i class="fa-regular fa-folder-open text-[10px] mr-1.5" aria-hidden="true"></i>' : '';
+                return `<button type="button" role="tab" id="tab-${cat.id}" aria-selected="${isSelected}" tabindex="${isSelected ? '0' : '-1'}" onclick="setCategory('${cat.id}', { updateUrl: true })" class="tab-chip ${isFlp ? 'tab-chip-flp' : ''} px-3.5 py-2 rounded-full text-xs font-medium inline-flex items-center cursor-pointer">${icon}${cat.label}</button>`;
             }).join('');
         }
 
-        function setCategory(id) {
+        function setCategory(id, options = {}) {
             activeCategory = id;
             renderCategories();
+            const selectedBtn = document.getElementById(`tab-${id}`);
+            if (selectedBtn && typeof selectedBtn.scrollIntoView === 'function') {
+                selectedBtn.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+            }
+            if (options.updateUrl) {
+                try {
+                    const url = new URL(window.location.href);
+                    if (id === 'flp') {
+                        url.searchParams.set('tab', 'flp');
+                    } else {
+                        url.searchParams.delete('tab');
+                    }
+                    window.history.replaceState({}, '', url);
+                } catch (_) {}
+            }
             filterCatalog();
+        }
+
+        function createProductCard(p) {
+            const card = document.createElement('article');
+            card.onclick = () => p.isComboPage ? openComboPage() : openModal(p.id);
+            card.className = `${p.isComboPage ? 'card-combo' : 'card-clean'} rounded-2xl p-3.5 sm:p-4 flex flex-col justify-between gap-3.5 sm:gap-4 cursor-pointer group ${p.isLocked ? 'opacity-75' : ''}`;
+
+            const audioHtml = p.audioDemoUrl ? buildAudioWidget(p) : '';
+            const priceHtml = p.oldPrice
+                ? `<div class="flex items-baseline gap-2 font-mono"><span class="text-xs text-zinc-500 line-through">${p.oldPrice}</span><span class="text-base font-black text-amber-300">${p.price}</span></div>`
+                : `<span class="text-base font-mono font-black ${p.isLocked ? 'text-zinc-500' : 'text-white'}">${p.price}</span>`;
+            const aspectClass = p.isComboPage ? 'aspect-[3/2]' : 'aspect-square';
+
+            card.innerHTML = `
+                <div class="space-y-3">
+                    <div class="${aspectClass} rounded-xl overflow-hidden bg-[#07090D] border border-white/[0.06] relative">
+                        <img src="${p.imageUrl}" alt="${p.title}" loading="lazy" decoding="async" onerror="handleImgError(this, '${p.imageUrl}')" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300">
+                        <div class="img-fallback hidden absolute inset-0 flex-col items-center justify-center text-zinc-500 text-[10px] font-mono">
+                            <i class="fa-solid fa-image mb-1" aria-hidden="true"></i>
+                            <span class="fallback-path hidden"></span>
+                        </div>
+                    </div>
+                    <div class="space-y-1">
+                        <span class="text-[10px] font-mono uppercase tracking-wider ${p.isComboPage ? 'text-amber-300' : 'text-zinc-500'} block">${p.category}</span>
+                        <h3 class="text-sm font-bold text-white leading-snug line-clamp-2">${p.title}</h3>
+                        <p class="text-xs text-zinc-400 line-clamp-2 leading-relaxed">${p.headline}</p>
+                    </div>
+                    ${audioHtml}
+                </div>
+                <div class="pt-3 border-t border-white/[0.07] flex items-center justify-between">
+                    ${priceHtml}
+                    <span class="text-[11px] font-mono text-zinc-400 group-hover:text-amber-300 transition-colors">
+                        ${p.isComboPage ? 'Ver oferta →' : 'Detalhes →'}
+                    </span>
+                </div>
+            `;
+            return card;
         }
 
         function filterCatalog(forced = null) {
             const q = normalizeText(forced !== null ? forced : document.getElementById('searchInput').value);
-            const list = products.filter(p => {
-                if (activeCategory !== 'all' && p.group !== activeCategory) return false;
-                if (!q) return true;
-                return normalizeText([p.title, p.id, p.category, ...(p.keywords || [])].join(' ')).includes(q);
-            });
+            const heading = document.getElementById('catalog-heading');
+            const flpBanner = document.getElementById('flp-context-banner');
+            const flpShortcut = document.getElementById('flp-shortcut-note');
+            const upcomingDetails = document.getElementById('flp-upcoming-details');
+            const upcomingGrid = document.getElementById('flp-upcoming-grid');
+            const upcomingLabel = document.getElementById('flp-upcoming-label');
+
+            const isFlpView = activeCategory === 'flp';
+            const coreProducts = products.filter(p => p.group !== 'flp');
+            const flpAvailable = products.filter(p => p.group === 'flp' && !p.isLocked);
+            const flpUpcoming = products.filter(p => p.group === 'flp' && p.isLocked);
+
+            let list = [];
+            let showUpcoming = false;
+
+            if (q) {
+                const pool = isFlpView ? products.filter(p => p.group === 'flp') : products;
+                list = pool.filter(p => normalizeText([p.title, p.id, p.category, ...(p.keywords || [])].join(' ')).includes(q));
+                if (activeCategory !== 'all' && !isFlpView) {
+                    list = list.filter(p => p.group === activeCategory);
+                }
+            } else if (isFlpView) {
+                list = flpAvailable;
+                showUpcoming = flpUpcoming.length > 0;
+            } else if (activeCategory === 'all') {
+                list = coreProducts;
+            } else {
+                list = coreProducts.filter(p => p.group === activeCategory);
+            }
+
+            if (heading) {
+                heading.textContent = isFlpView ? 'FLPs Hertz Cartel' : 'Catálogo Studio Groove';
+            }
+            if (flpBanner) flpBanner.classList.toggle('hidden', !isFlpView);
+            if (flpShortcut) flpShortcut.classList.toggle('hidden', isFlpView || Boolean(q));
+
+            if (upcomingDetails && upcomingGrid) {
+                if (showUpcoming) {
+                    upcomingGrid.innerHTML = '';
+                    flpUpcoming.forEach(p => upcomingGrid.appendChild(createProductCard(p)));
+                    if (upcomingLabel) upcomingLabel.textContent = `Ver próximos lançamentos FLP (${flpUpcoming.length})`;
+                    upcomingDetails.classList.remove('hidden');
+                } else {
+                    upcomingDetails.open = false;
+                    upcomingDetails.classList.add('hidden');
+                }
+            }
+
+            const countEl = document.getElementById('catalog-count');
+            if (q) {
+                countEl.textContent = `${list.length} resultado${list.length === 1 ? '' : 's'} para "${(forced !== null ? forced : document.getElementById('searchInput').value).trim()}"`;
+            } else if (isFlpView) {
+                countEl.textContent = `${flpAvailable.length} FLPs disponíveis agora · ${flpUpcoming.length} em breve`;
+            } else if (activeCategory === 'all') {
+                countEl.textContent = `${coreProducts.length} ativos principais · FLPs ocultos na guia FLPs`;
+            } else {
+                countEl.textContent = `${list.length} ativo${list.length === 1 ? '' : 's'} nesta categoria`;
+            }
+
             renderCards(list);
         }
 
         function renderCards(list) {
             const container = document.getElementById('cards-container');
-            document.getElementById('catalog-count').textContent = `${list.length} de ${products.length} ativos`;
             container.innerHTML = '';
 
             if (!list.length) {
@@ -1181,59 +1526,56 @@
                 return;
             }
 
-            list.forEach(p => {
-                const card = document.createElement('article');
-                card.onclick = () => p.isComboPage ? openComboPage() : openModal(p.id);
-                card.className = `${p.isComboPage ? 'card-combo' : 'card-clean'} rounded-2xl p-4 flex flex-col justify-between gap-4 cursor-pointer group ${p.isLocked ? 'opacity-65' : ''}`;
-
-                const audioHtml = p.audioDemoUrl ? buildAudioWidget(p) : '';
-                const priceHtml = p.oldPrice
-                    ? `<div class="flex items-baseline gap-2 font-mono"><span class="text-xs text-zinc-500 line-through">${p.oldPrice}</span><span class="text-base font-black text-amber-300">${p.price}</span></div>`
-                    : `<span class="text-base font-mono font-black ${p.isLocked ? 'text-zinc-500' : 'text-white'}">${p.price}</span>`;
-
-                card.innerHTML = `
-                    <div class="space-y-3">
-                        <div class="aspect-square rounded-xl overflow-hidden bg-[#07090D] border border-white/[0.06] relative">
-                            <img src="${p.imageUrl}" alt="${p.title}" loading="lazy" decoding="async" onerror="handleImgError(this, '${p.imageUrl}')" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300">
-                            <div class="img-fallback hidden absolute inset-0 flex-col items-center justify-center text-zinc-500 text-[10px] font-mono">
-                                <i class="fa-solid fa-image mb-1"></i>
-                                <span class="fallback-path hidden"></span>
-                            </div>
-                        </div>
-                        <div class="space-y-1">
-                            <span class="text-[10px] font-mono uppercase tracking-wider ${p.isComboPage ? 'text-amber-300' : 'text-zinc-500'} block">${p.category}</span>
-                            <h3 class="text-sm font-bold text-white leading-snug line-clamp-2">${p.title}</h3>
-                            <p class="text-xs text-zinc-400 line-clamp-2 leading-relaxed">${p.headline}</p>
-                        </div>
-                        ${audioHtml}
-                    </div>
-                    <div class="pt-3 border-t border-white/[0.07] flex items-center justify-between">
-                        ${priceHtml}
-                        <span class="text-[11px] font-mono text-zinc-400 group-hover:text-amber-300 transition-colors">
-                            ${p.isComboPage ? 'Ver oferta →' : 'Detalhes →'}
-                        </span>
-                    </div>
-                `;
-                container.appendChild(card);
-            });
+            list.forEach(p => container.appendChild(createProductCard(p)));
             syncAudioUI();
         }
 
         function renderServices() {
             const container = document.getElementById('services-container');
-            container.innerHTML = services.map(s => `
-                <article onclick="openServicePage('${s.id}')" class="card-clean rounded-2xl p-5 flex flex-col justify-between gap-5 cursor-pointer group">
-                    <div class="space-y-2">
-                        <span class="text-[10px] font-mono uppercase tracking-wider text-zinc-500 block">${s.tag}</span>
-                        <h3 class="text-lg font-extrabold text-white">${s.title}</h3>
-                        <p class="text-xs text-zinc-400 leading-relaxed">${s.desc}</p>
-                    </div>
-                    <div class="pt-3 border-t border-white/[0.07] flex items-center justify-between">
-                        <span class="text-sm font-mono font-black ${s.color}">${s.price}</span>
-                        <span class="text-[11px] font-mono text-zinc-400 group-hover:text-white transition-colors">Abrir →</span>
-                    </div>
-                </article>
-            `).join('');
+            container.innerHTML = services.map(s => {
+                const bulletsHtml = (s.bullets || []).map(b => `
+                    <li class="flex items-start gap-2 text-xs text-zinc-200/90">
+                        <i class="fa-solid fa-check ${s.color} mt-0.5 text-[10px] shrink-0" aria-hidden="true"></i>
+                        <span>${b}</span>
+                    </li>
+                `).join('');
+
+                return `
+                    <article onclick="openServicePage('${s.id}')" class="service-card ${s.cardClass} rounded-2xl p-5 sm:p-6 flex flex-col justify-between gap-5 cursor-pointer group">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="w-10 h-10 rounded-xl border ${s.iconBg} flex items-center justify-center shrink-0">
+                                    <i class="${s.icon} text-sm" aria-hidden="true"></i>
+                                </span>
+                                <span class="text-[10px] font-mono font-bold uppercase tracking-wider px-2.5 py-1 rounded-full border ${s.badgeClass}">
+                                    ${s.badge}
+                                </span>
+                            </div>
+
+                            <div class="space-y-1.5">
+                                <span class="text-[10px] font-mono uppercase tracking-wider text-zinc-400 block">${s.tag}</span>
+                                <h3 class="text-lg sm:text-xl font-black text-white leading-snug">${s.title}</h3>
+                                <p class="text-xs sm:text-[13px] text-zinc-300 leading-relaxed">${s.desc}</p>
+                            </div>
+
+                            <ul class="space-y-2 pt-3 border-t border-white/[0.08]">
+                                ${bulletsHtml}
+                            </ul>
+                        </div>
+
+                        <div class="space-y-3.5 pt-3 border-t border-white/[0.08]">
+                            <div class="flex items-baseline justify-between gap-2 font-mono">
+                                <span class="text-[10px] uppercase tracking-wider text-zinc-400">${s.priceLabel}</span>
+                                <span class="text-base sm:text-lg font-black ${s.color}">${s.price}</span>
+                            </div>
+                            <div class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border text-xs font-extrabold inline-flex items-center justify-center gap-2 transition-colors ${s.btnClass}">
+                                <span>${s.ctaLabel}</span>
+                                <i class="fa-solid fa-arrow-right text-[10px]" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
         }
 
         function openModal(productId) {
@@ -1287,13 +1629,16 @@
             const prodParam = params.get('prod');
             const servParam = params.get('serv');
             const comboParam = params.get('combo');
+            const tabParam = params.get('tab');
             const searchParam = params.get('search');
+
+            if (tabParam && normalizeText(tabParam) === 'flp') {
+                activeCategory = 'flp';
+            }
 
             renderCategories();
             renderServices();
             bindWhatsAppLinks();
-            updateCountdown();
-            setInterval(updateCountdown, 1000);
 
             if (flpParam) {
                 const found = products.find(p => p.type === 'flp' && normalizeText(p.id) === normalizeText(flpParam));
@@ -1311,10 +1656,22 @@
             }
 
             if (comboParam) {
-                openComboPage();
+                const normalizedCombo = normalizeText(comboParam);
+                if (normalizedCombo === 'virada') {
+                    openComboPage({ fromLegacyVirada: true, paramValue: 'tech-house' });
+                } else if (normalizedCombo === 'kit') {
+                    openComboPage({ fromLegacyVirada: false, paramValue: 'kit' });
+                } else {
+                    openComboPage({ fromLegacyVirada: false, paramValue: 'tech-house' });
+                }
             } else if (servParam) {
                 const foundServ = services.find(s => normalizeText(s.id) === normalizeText(servParam));
                 if (foundServ) openServicePage(foundServ.id);
+            } else if (tabParam && normalizeText(tabParam) === 'flp') {
+                setTimeout(() => {
+                    const el = document.getElementById('catalogo');
+                    if (el) el.scrollIntoView({ behavior: 'smooth' });
+                }, 40);
             }
         }
 

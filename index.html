@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Studio Groove | Combo Virada 2027 (3 em 1) · Assets &amp; Serviços</title>
+    <title>Studio Groove | Combo Tech House 3 em 1 · Assets &amp; Serviços</title>
 
     <!-- OPEN GRAPH (PRÉVIA NO WHATSAPP / REDES SOCIAIS) -->
-    <meta name="title" content="Combo Virada 2027 · Aura X + TTG + Vital Sound Essence">
-    <meta property="og:title" content="Combo Virada 2027 (3 em 1) · R$ 119,90 (38% OFF)">
-    <meta property="og:description" content="Menos loop travado. Mais track pronta. Aura X + Pack TTG Vol. 1 + 151 presets de Vital (R$ 193 avulso) por R$ 119,90 até 31/12.">
-    <meta property="og:image" content="https://studio-groove.vercel.app/assets/img/banner-virada-tech-house.jpg">
+    <meta name="title" content="Combo Tech House 3 em 1 · Studio Groove">
+    <meta property="og:title" content="Combo Tech House 3 em 1 · Studio Groove (R$ 147,00 · 24% OFF)">
+    <meta property="og:description" content="Aura X (Windows VST3) + Pack TTG Vol. 1 (WAV 24-bit) + Vital Sound Essence (151 presets completos pagos, R$ 59 avulso). De R$ 193,00 por R$ 147,00 à vista (24% OFF) ou 12x de R$ 15,20.">
+    <meta property="og:image" content="https://studio-groove.vercel.app/assets/img/combo-tech-house-3em1.jpg">
     <meta property="og:url" content="https://studio-groove.vercel.app/">
     <meta property="og:type" content="website">
 
@@ -134,13 +134,9 @@
             </button>
 
             <nav class="flex items-center gap-3 sm:gap-5 text-xs font-medium text-zinc-400">
-                <button type="button" onclick="openComboPage()" class="text-amber-300 hover:text-amber-200 font-bold cursor-pointer">Combo</button>
+                <button type="button" onclick="openComboPage()" class="text-amber-300 hover:text-amber-200 font-bold cursor-pointer">Combo 3 em 1</button>
                 <button type="button" onclick="showStoreView('catalogo')" class="hover:text-white transition-colors cursor-pointer">Catálogo</button>
                 <button type="button" onclick="showStoreView('servicos')" class="hover:text-white transition-colors cursor-pointer">Serviços</button>
-                <span class="hidden sm:inline-flex items-center gap-1.5 font-mono text-[11px] text-amber-300/90 bg-amber-500/10 border border-amber-500/25 px-2.5 py-1 rounded-full">
-                    <i class="fa-regular fa-clock text-[10px]"></i>
-                    <span id="nav-countdown">00d 00h 00m</span>
-                </span>
             </nav>
         </div>
     </header>
@@ -150,16 +146,16 @@
     <!-- ===================================================== -->
     <main id="store-view" class="flex-grow max-w-5xl w-full mx-auto px-4 sm:px-6 pt-5 pb-16 space-y-16">
 
-        <!-- TOPO PADRÃO: BANNER VIRADA + OFERTA DIRETA -->
-        <section id="virada-top-hero" class="space-y-6">
+        <!-- TOPO PADRÃO: BANNER COMBO TECH HOUSE 3 EM 1 + OFERTA DIRETA -->
+        <section id="combo-top-hero" class="space-y-6">
             <!-- BANNER NO TOPO ABSOLUTO (MOBILE E DESKTOP) -->
             <a href="https://pay.hotmart.com/T109204678C" target="_blank" rel="noopener noreferrer" class="block w-full rounded-2xl overflow-hidden border border-amber-500/30 shadow-2xl shadow-black/80 group bg-[#080A0F]">
                 <img
-                    src="assets/img/banner-virada-tech-house.jpg"
-                    alt="Combo Virada 2027 - 3 em 1 Studio Groove: Aura X + Tools Tech Grooves + Vital Sound Essence"
+                    src="assets/img/combo-tech-house-3em1.jpg"
+                    alt="Combo Tech House 3 em 1 · Studio Groove: Aura X + Tools Tech Grooves Vol. 1 + Vital Sound Essence"
                     fetchpriority="high"
                     decoding="async"
-                    onerror="handleImgError(this, 'assets/img/banner-virada-tech-house.jpg')"
+                    onerror="handleImgError(this, 'assets/img/combo-tech-house-3em1.jpg')"
                     class="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.015]"
                 >
                 <div class="img-fallback hidden py-14 flex-col items-center justify-center text-center text-zinc-500 font-mono text-xs">
@@ -172,9 +168,7 @@
             <!-- BLOCO DE CONVERSÃO MINIMALISTA (DIRETO AO PONTO) -->
             <div class="max-w-3xl mx-auto text-center space-y-5 pt-1">
                 <div class="inline-flex items-center gap-2 text-[11px] font-mono text-amber-300/95 bg-amber-500/10 border border-amber-500/25 px-3 py-1 rounded-full">
-                    <span>BLACK DA VIRADA · 38% OFF</span>
-                    <span class="text-zinc-600">•</span>
-                    <span>ENCERRA EM <strong id="hero-countdown" class="text-white">00d 00h 00m 00s</strong></span>
+                    <span>COMBO TECH HOUSE 3 EM 1 · 24% OFF</span>
                 </div>
 
                 <h1 class="text-2xl sm:text-4xl lg:text-[42px] font-black text-white tracking-tight leading-[1.1]">
@@ -182,21 +176,21 @@
                 </h1>
 
                 <p class="text-sm sm:text-base text-zinc-400 max-w-xl mx-auto leading-relaxed">
-                    Bateria calibrada de pista (<strong class="text-zinc-200">TTG Vol. 1</strong>), melodias MIDI no tom em 1 clique (<strong class="text-zinc-200">Aura X</strong>) e <strong class="text-zinc-200">151 presets</strong> pro Vital gratuito (<strong class="text-zinc-200">VSE</strong>).
+                    Bateria calibrada de pista (<strong class="text-zinc-200">TTG Vol. 1 · WAV 24-bit</strong>), melodias MIDI no tom em 1 clique (<strong class="text-zinc-200">Aura X · Windows VST3</strong>) e <strong class="text-zinc-200">Vital Sound Essence</strong> (151 presets completos pagos para Vital).
                 </p>
 
                 <!-- PREÇO LIMPO -->
                 <div class="flex flex-wrap items-baseline justify-center gap-x-3 gap-y-1 pt-1 font-mono">
                     <span class="text-sm text-zinc-500 line-through">R$ 193,00</span>
-                    <span class="text-3xl sm:text-4xl font-black text-white">R$ 119,90</span>
-                    <span class="text-xs sm:text-sm text-amber-300">ou 12x de R$ 12,40</span>
+                    <span class="text-3xl sm:text-4xl font-black text-white">R$ 147,00</span>
+                    <span class="text-xs sm:text-sm text-amber-300">à vista ou 12x de R$ 15,20 · economia de R$ 46,00</span>
                 </div>
 
                 <!-- CTAs -->
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
                     <a href="https://pay.hotmart.com/T109204678C" target="_blank" rel="noopener noreferrer" class="btn-primary w-full sm:w-auto px-8 py-4 rounded-xl text-sm sm:text-base inline-flex items-center justify-center gap-2.5">
                         <i class="fa-solid fa-bolt"></i>
-                        <span>GARANTIR O COMBO AGORA</span>
+                        <span>GARANTIR O COMBO 3 EM 1</span>
                     </a>
                     <button type="button" onclick="openComboPage()" class="btn-secondary w-full sm:w-auto px-6 py-4 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer">
                         <span>Ver detalhes e ouvir demo</span>
@@ -205,7 +199,7 @@
                 </div>
 
                 <p class="text-[11px] font-mono text-zinc-500">
-                    Acesso imediato na Hotmart · Garantia de 7 dias · 100% Royalties Free
+                    Aura X: Windows VST3 · TTG: WAV 24-bit · VSE: Vital · Acesso imediato na Hotmart · Garantia de 7 dias · 100% Royalties Free
                 </p>
             </div>
         </section>
@@ -238,7 +232,7 @@
                             <span>GARANTIR AGORA</span>
                         </a>
                         <button type="button" onclick="openComboPage()" class="btn-secondary px-5 py-3.5 rounded-xl text-xs font-mono text-amber-300 cursor-pointer">
-                            Ver Combo 3 em 1 (38% OFF)
+                            Ver Combo Tech House 3 em 1 (24% OFF)
                         </button>
                     </div>
                 </div>
@@ -278,9 +272,19 @@
     </main>
 
     <!-- ===================================================== -->
-    <!-- VISÃO 2: MINI PÁGINA DE VENDAS — COMBO VIRADA 2027    -->
+    <!-- VISÃO 2: MINI PÁGINA DE VENDAS — COMBO TECH HOUSE 3 EM 1 -->
     <!-- ===================================================== -->
-    <section id="combo-virada-view" class="hidden flex-grow max-w-4xl w-full mx-auto px-4 sm:px-6 pt-5 pb-16 space-y-14">
+    <section id="combo-tech-house-view" class="hidden flex-grow max-w-4xl w-full mx-auto px-4 sm:px-6 pt-5 pb-16 space-y-14">
+
+        <!-- AVISO DISCRETO PARA LINKS ANTIGOS (?combo=virada) -->
+        <div id="legacy-virada-notice" class="hidden rounded-xl border border-amber-500/35 bg-amber-500/10 px-4 py-3 text-xs text-amber-200 flex items-start justify-between gap-3">
+            <p class="leading-relaxed">
+                A condição especial de Virada encerrou em 31/12 — confira abaixo a condição oficial atual do <strong class="text-white">Combo Tech House 3 em 1</strong>.
+            </p>
+            <button type="button" onclick="document.getElementById('legacy-virada-notice').classList.add('hidden')" aria-label="Fechar aviso" class="text-amber-300/80 hover:text-white shrink-0 px-1 cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
 
         <!-- BANNER NO TOPO ABSOLUTO (MOBILE E DESKTOP) -->
         <div class="space-y-5">
@@ -289,16 +293,16 @@
                     <i class="fa-solid fa-arrow-left text-[11px]"></i> Vitrine
                 </button>
                 <span class="font-mono text-[11px] text-amber-300">
-                    Encerra em <strong id="combo-cd-top" class="text-white">00d 00h 00m 00s</strong>
+                    Condição oficial · 24% OFF (R$ 46,00 de economia)
                 </span>
             </div>
 
             <a href="https://pay.hotmart.com/T109204678C" target="_blank" rel="noopener noreferrer" class="block w-full rounded-2xl overflow-hidden border border-amber-500/35 shadow-2xl shadow-black/80 bg-[#080A0F]">
                 <img
-                    src="assets/img/banner-virada-tech-house.jpg"
-                    alt="Combo Virada 2027 - Aura X + Tools Tech Grooves + Vital Sound Essence"
+                    src="assets/img/combo-tech-house-3em1.jpg"
+                    alt="Combo Tech House 3 em 1 · Studio Groove: Aura X + Tools Tech Grooves Vol. 1 + Vital Sound Essence"
                     decoding="async"
-                    onerror="handleImgError(this, 'assets/img/banner-virada-tech-house.jpg')"
+                    onerror="handleImgError(this, 'assets/img/combo-tech-house-3em1.jpg')"
                     class="w-full h-auto block"
                 >
                 <div class="img-fallback hidden py-14 flex-col items-center justify-center text-center text-zinc-500 font-mono text-xs">
@@ -311,28 +315,28 @@
             <!-- COPY ACIMA DA DOBRA: DIRETA, FORTE E SEM ENROLAÇÃO -->
             <div class="max-w-2xl mx-auto text-center space-y-5 pt-2">
                 <h1 class="text-2xl sm:text-4xl font-black text-white tracking-tight leading-[1.1]">
-                    Pare de perder horas travado no Piano Roll. <span class="text-amber-300">Leve os 3 ativos essenciais por menos que o preço de 2.</span>
+                    Pare de perder horas travado no Piano Roll. <span class="text-amber-300">Leve os 3 ativos oficiais com 24% OFF.</span>
                 </h1>
 
                 <p class="text-sm sm:text-base text-zinc-400 leading-relaxed">
-                    Bateria de pista, hooks MIDI no tom certo e 151 presets prontos pro Vital — o fluxo completo para terminar suas tracks em 2027.
+                    Bateria de pista em WAV 24-bit, hooks MIDI no tom certo (Windows VST3) e 151 presets completos para Vital — o fluxo completo de produção Tech House do Studio Groove.
                 </p>
 
                 <div class="flex flex-wrap items-baseline justify-center gap-x-3 gap-y-1 font-mono pt-1">
                     <span class="text-sm text-zinc-500 line-through">R$ 193,00</span>
-                    <span class="text-4xl font-black text-white">R$ 119,90</span>
-                    <span class="text-xs sm:text-sm text-amber-300">ou 12x de R$ 12,40</span>
+                    <span class="text-4xl font-black text-white">R$ 147,00</span>
+                    <span class="text-xs sm:text-sm text-amber-300">à vista ou 12x de R$ 15,20</span>
                 </div>
 
                 <div class="pt-1">
                     <a href="https://pay.hotmart.com/T109204678C" target="_blank" rel="noopener noreferrer" class="btn-primary w-full sm:w-auto px-10 py-4 rounded-xl text-sm sm:text-base inline-flex items-center justify-center gap-2.5">
                         <i class="fa-solid fa-bolt"></i>
-                        <span>GARANTIR OS 3 ATIVOS AGORA</span>
+                        <span>GARANTIR COMBO TECH HOUSE 3 EM 1</span>
                     </a>
                 </div>
 
                 <p class="text-[11px] font-mono text-zinc-500">
-                    Economia real de R$ 73,10 · Acesso imediato · 7 dias de garantia Hotmart
+                    Economia real de R$ 46,00 (24% OFF) · Acesso imediato · 7 dias de garantia Hotmart
                 </p>
             </div>
         </div>
@@ -351,7 +355,7 @@
                     </div>
                     <div class="flex items-center justify-between text-[11px] font-mono">
                         <span class="text-amber-400 font-bold">01 · BATERIA</span>
-                        <span class="text-zinc-500 line-through">R$ 67</span>
+                        <span class="text-zinc-500 line-through">R$ 67,00</span>
                     </div>
                     <h3 class="text-base font-extrabold text-white">Tools Tech Grooves Vol. 1</h3>
                     <p class="text-xs text-zinc-400 leading-relaxed">
@@ -366,11 +370,11 @@
                     </div>
                     <div class="flex items-center justify-between text-[11px] font-mono">
                         <span class="text-cyan-400 font-bold">02 · MELODIA MIDI</span>
-                        <span class="text-zinc-500 line-through">R$ 67</span>
+                        <span class="text-zinc-500 line-through">R$ 67,00</span>
                     </div>
-                    <h3 class="text-base font-extrabold text-white">Aura X (Plugin VST3)</h3>
+                    <h3 class="text-base font-extrabold text-white">Aura X (Plugin Windows VST3)</h3>
                     <p class="text-xs text-zinc-400 leading-relaxed">
-                        Gera hooks e melodias na escala certa com 1 clique. Arraste o MIDI pro Piano Roll e edite do seu jeito.
+                        Gera hooks e melodias na escala certa com 1 clique no Windows (VST3). Arraste o MIDI pro Piano Roll e edite do seu jeito.
                     </p>
                 </article>
 
@@ -380,11 +384,11 @@
                     </div>
                     <div class="flex items-center justify-between text-[11px] font-mono">
                         <span class="text-[#00FF66] font-bold">03 · TIMBRES</span>
-                        <span class="text-zinc-500 line-through">R$ 59</span>
+                        <span class="text-zinc-500 line-through">R$ 59,00</span>
                     </div>
-                    <h3 class="text-base font-extrabold text-white">Vital Sound Essence (151 Presets)</h3>
+                    <h3 class="text-base font-extrabold text-white">Vital Sound Essence (151 Presets Completos)</h3>
                     <p class="text-xs text-zinc-400 leading-relaxed">
-                        Bass, leads, plucks e FX com macros mapeados para Tech House. Roda no Vital 100% gratuito.
+                        Produto completo pago (valor avulso R$ 59,00): bass, leads, plucks e FX com macros mapeados para Tech House, prontos para usar no sintetizador Vital.
                     </p>
                 </article>
             </div>
@@ -394,23 +398,23 @@
         <div class="card-combo rounded-2xl p-6 sm:p-10 text-center space-y-6">
             <div class="space-y-2 max-w-lg mx-auto">
                 <p class="text-xs font-mono text-zinc-400">
-                    Aura X (R$ 67) + TTG (R$ 67) + VSE (R$ 59) = <span class="line-through">R$ 193,00</span>
+                    Aura X (R$ 67,00) + TTG Vol. 1 (R$ 67,00) + Vital Sound Essence (R$ 59,00) = <span class="line-through">R$ 193,00</span>
                 </p>
                 <h2 class="text-2xl sm:text-3xl font-black text-white">
-                    Leve os 3 juntos por <span class="text-amber-300">R$ 119,90</span>
+                    Leve os 3 juntos por <span class="text-amber-300">R$ 147,00</span>
                 </h2>
                 <p class="text-xs sm:text-sm text-zinc-300">
-                    Na prática, você paga menos que os dois primeiros e leva os <strong class="text-white">151 presets do Vital de bônus</strong>.
+                    Inclui os 3 produtos completos oficiais do Studio Groove — incluindo o <strong class="text-white">Vital Sound Essence — 151 presets completos (valor avulso R$ 59,00)</strong>, produto pago incluso no combo — com <strong class="text-white">R$ 46,00 de economia (24% OFF)</strong>.
                 </p>
             </div>
 
             <div class="space-y-3">
                 <a href="https://pay.hotmart.com/T109204678C" target="_blank" rel="noopener noreferrer" class="btn-primary w-full sm:w-auto px-10 py-4 rounded-xl text-sm sm:text-base inline-flex items-center justify-center gap-2.5">
                     <i class="fa-solid fa-lock"></i>
-                    <span>GARANTIR AGORA · 12x DE R$ 12,40</span>
+                    <span>GARANTIR AGORA · 12x DE R$ 15,20</span>
                 </a>
                 <p class="text-[11px] font-mono text-zinc-400">
-                    Condição válida até 31/12 às 23h59 (<span id="combo-cd-bottom" class="text-amber-300">00d 00h 00m 00s</span>) · Garantia incondicional de 7 dias
+                    R$ 147,00 à vista ou 12x de R$ 15,20 · Acesso imediato · Garantia incondicional de 7 dias
                 </p>
             </div>
         </div>
@@ -419,11 +423,11 @@
         <div class="space-y-2.5 max-w-2xl mx-auto">
             <details class="card-clean rounded-xl px-5 py-3.5 cursor-pointer">
                 <summary class="flex items-center justify-between text-xs sm:text-sm font-bold text-white list-none">
-                    <span>Funciona no FL Studio, Ableton e Vital gratuito?</span>
+                    <span>Funciona no FL Studio, Ableton e no sintetizador Vital?</span>
                     <i class="fa-solid fa-chevron-down text-zinc-500 text-xs chevron transition-transform"></i>
                 </summary>
                 <p class="text-xs text-zinc-400 leading-relaxed mt-3 pt-3 border-t border-white/[0.06]">
-                    Sim. O Aura X roda em DAWs com suporte VST3 (FL Studio, Ableton etc.), o Pack TTG vem em WAV 24-bit universal e os 151 presets do VSE funcionam na versão gratuita do Vital.
+                    Sim. O Aura X roda no Windows em DAWs com suporte a VST3 (FL Studio, Ableton etc.), o Pack TTG Vol. 1 vem em WAV 24-bit universal e o Vital Sound Essence (151 presets completos pagos, valor avulso R$ 59,00) funciona no sintetizador Vital.
                 </p>
             </details>
 
@@ -610,11 +614,10 @@
 
     <script>
         const WHATSAPP_NUMBER = "5511973247616";
-        const VIRADA_DEADLINE = new Date("2026-12-31T23:59:59-03:00").getTime();
 
         const CATEGORIES = [
             { id: "all", label: "Todos" },
-            { id: "combos", label: "Combo 38% OFF" },
+            { id: "combos", label: "Combo 24% OFF" },
             { id: "plugins", label: "Plugins MIDI" },
             { id: "packs", label: "Packs & Presets" },
             { id: "cursos", label: "Cursos" },
@@ -623,24 +626,24 @@
 
         const products = [
             {
-                id: "combo-virada",
+                id: "combo-tech-house",
                 group: "combos",
                 type: "combo",
                 isComboPage: true,
                 isLocked: false,
-                category: "Combo 3 em 1 · 38% OFF",
-                title: "Combo Virada 2027 (Aura X + TTG + VSE)",
+                category: "Combo 3 em 1 · 24% OFF",
+                title: "Combo Tech House 3 em 1 (Aura X + TTG + VSE)",
                 oldPrice: "R$ 193,00",
-                price: "R$ 119,90",
-                imageUrl: "assets/img/combo-da-virada01-ttg-vse-aura-x.jpg",
-                headline: "Bateria de pista, hooks MIDI em 1 clique e 151 presets pro Vital por menos que o preço de 2.",
-                fullDesc: "Leve os 3 ativos oficiais do Studio Groove juntos com R$ 73,10 de economia até 31/12.",
+                price: "R$ 147,00",
+                imageUrl: "assets/img/combo-tech-house-3em1.jpg",
+                headline: "Aura X (Windows VST3), Pack TTG Vol. 1 (WAV 24-bit) e Vital Sound Essence (151 presets completos pagos) com 24% OFF.",
+                fullDesc: "Os 3 ativos oficiais do Studio Groove juntos por R$ 147,00 à vista ou 12x de R$ 15,20 (R$ 46,00 de economia).",
                 benefits: [
-                    "Aura X (R$ 67) — Melodias e hooks MIDI no tom",
-                    "Pack TTG Vol. 1 (R$ 67) — Bateria WAV 24-bit calibrada",
-                    "Vital Sound Essence (R$ 59) — 151 presets pro Vital gratuito"
+                    "Aura X (valor avulso R$ 67,00) — Melodias e hooks MIDI no tom (Windows VST3)",
+                    "Pack TTG Vol. 1 (valor avulso R$ 67,00) — Bateria WAV 24-bit calibrada",
+                    "Vital Sound Essence (valor avulso R$ 59,00) — 151 presets completos pagos para Vital"
                 ],
-                keywords: ["combo", "virada", "black", "aura x", "ttg", "vse", "vital"],
+                keywords: ["combo", "tech house", "kit", "3 em 1", "aura x", "ttg", "vse", "vital"],
                 hotmartUrl: "https://pay.hotmart.com/T109204678C"
             },
             {
@@ -648,18 +651,18 @@
                 group: "plugins",
                 type: "prod",
                 isLocked: false,
-                category: "Plugin MIDI / VST3",
+                category: "Plugin MIDI · Windows VST3",
                 title: "AURA X — Gerador de Melodias & Hooks",
                 price: "R$ 67,00",
                 imageUrl: "assets/img/AURA-X_capa.jpg",
                 headline: "Gere hooks e melodias MIDI na escala certa com 1 clique e arraste pro Piano Roll.",
-                fullDesc: "O Aura X acelera a criação de melodias e hooks de Tech House usando o motor Pythagoras. Arraste o MIDI direto pro Vital, Serum ou nativos e edite cada nota.",
+                fullDesc: "O Aura X (Windows VST3) acelera a criação de melodias e hooks de Tech House usando o motor Pythagoras. Arraste o MIDI direto pro Vital, Serum ou nativos e edite cada nota.",
                 benefits: [
+                    "Compatível com Windows (VST3)",
                     "Geração inteligente de hooks na escala certa",
-                    "Histórico de variações para testar ideias em segundos",
                     "MIDI 100% editável em qualquer synth"
                 ],
-                keywords: ["aurax", "aura x", "melodia", "midi", "vst", "plugin"],
+                keywords: ["aurax", "aura x", "melodia", "midi", "vst", "vst3", "windows", "plugin"],
                 hotmartUrl: "https://uxfpwl.s.gy/Aura-x"
             },
             {
@@ -711,12 +714,12 @@
                 title: "Vital Sound Essence (VSE)",
                 price: "R$ 59,00",
                 imageUrl: "assets/img/vse.jpg",
-                headline: "151 timbres prontos de Tech House com macros mapeados pro Vital gratuito.",
-                fullDesc: "Bass, Lead, Pluck e Synth FX com densidade de pista, limpos na mixagem e compatíveis com a versão gratuita do Vital.",
+                headline: "151 presets completos pagos de Tech House com macros mapeados para Vital.",
+                fullDesc: "Produto completo pago (valor avulso R$ 59,00): bass, lead, pluck e synth FX com densidade de pista, limpos na mixagem e prontos para uso no sintetizador Vital.",
                 benefits: [
-                    "151 presets prontos para Tech House",
+                    "151 presets completos pagos para Tech House",
                     "Macros mapeados para modulação rápida",
-                    "Funciona no Vital gratuito"
+                    "Compatível com o sintetizador Vital"
                 ],
                 keywords: ["vse", "vital", "presets", "151", "synth"],
                 hotmartUrl: "https://pay.hotmart.com/J79242280M?off=tk67n165"
@@ -914,7 +917,7 @@
             }
         ];
 
-        const ALL_VIEW_IDS = ["store-view", "combo-virada-view", "mentoria-view", "mixmaster-view", "ghost-view"];
+        const ALL_VIEW_IDS = ["store-view", "combo-tech-house-view", "mentoria-view", "mixmaster-view", "ghost-view"];
         let activeCategory = "all";
         let playingProductId = null;
         const audioEl = document.getElementById('global-audio');
@@ -937,10 +940,19 @@
             });
         }
 
-        function openComboPage() {
+        function openComboPage(options = {}) {
             closeModal();
             hideAllViews();
-            document.getElementById('combo-virada-view').classList.remove('hidden');
+            document.getElementById('combo-tech-house-view').classList.remove('hidden');
+
+            const notice = document.getElementById('legacy-virada-notice');
+            if (notice) {
+                if (options.fromLegacyVirada === true) {
+                    notice.classList.remove('hidden');
+                } else {
+                    notice.classList.add('hidden');
+                }
+            }
 
             const ttg = products.find(p => p.id === 'ttg');
             const slot = document.getElementById('combo-ttg-audio-slot');
@@ -953,7 +965,7 @@
             try {
                 const url = new URL(window.location.href);
                 url.searchParams.delete('serv');
-                url.searchParams.set('combo', 'virada');
+                url.searchParams.set('combo', options.paramValue || 'tech-house');
                 window.history.replaceState({}, '', url);
             } catch (_) {}
         }
@@ -1103,26 +1115,8 @@
         audioEl.addEventListener('play', syncAudioUI);
         audioEl.addEventListener('ended', () => { audioEl.currentTime = 0; syncAudioUI(); });
 
-        function updateCountdown() {
-            const diff = Math.max(0, VIRADA_DEADLINE - Date.now());
-            const pad = n => String(n).padStart(2, '0');
-            const d = Math.floor(diff / 86400000);
-            const h = Math.floor((diff / 3600000) % 24);
-            const m = Math.floor((diff / 60000) % 60);
-            const s = Math.floor((diff / 1000) % 60);
-
-            const full = diff > 0 ? `${pad(d)}d ${pad(h)}h ${pad(m)}m ${pad(s)}s` : "ENCERRADO";
-            const short = diff > 0 ? `${pad(d)}d ${pad(h)}h ${pad(m)}m` : "ENCERRADO";
-
-            const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
-            setTxt('nav-countdown', short);
-            setTxt('hero-countdown', full);
-            setTxt('combo-cd-top', full);
-            setTxt('combo-cd-bottom', full);
-        }
-
         function renderChameleonHero(product) {
-            document.getElementById('virada-top-hero').classList.add('hidden');
+            document.getElementById('combo-top-hero').classList.add('hidden');
             document.getElementById('chameleon-hero').classList.remove('hidden');
 
             const img = document.getElementById('cham-image');
@@ -1292,8 +1286,6 @@
             renderCategories();
             renderServices();
             bindWhatsAppLinks();
-            updateCountdown();
-            setInterval(updateCountdown, 1000);
 
             if (flpParam) {
                 const found = products.find(p => p.type === 'flp' && normalizeText(p.id) === normalizeText(flpParam));
@@ -1311,7 +1303,14 @@
             }
 
             if (comboParam) {
-                openComboPage();
+                const normalizedCombo = normalizeText(comboParam);
+                if (normalizedCombo === 'virada') {
+                    openComboPage({ fromLegacyVirada: true, paramValue: 'tech-house' });
+                } else if (normalizedCombo === 'kit') {
+                    openComboPage({ fromLegacyVirada: false, paramValue: 'kit' });
+                } else {
+                    openComboPage({ fromLegacyVirada: false, paramValue: 'tech-house' });
+                }
             } else if (servParam) {
                 const foundServ = services.find(s => normalizeText(s.id) === normalizeText(servParam));
                 if (foundServ) openServicePage(foundServ.id);

@@ -50,8 +50,42 @@
         h1, h2, h3 { text-wrap: balance; }
         p, li { text-wrap: pretty; }
 
-        .hero-cta-title { font-size: clamp(1.45rem, 1.05rem + 2.1vw, 2.35rem); }
+        .hero-mini-title { font-size: clamp(1.12rem, 0.95rem + 1.1vw, 1.55rem); }
         .sales-h1 { font-size: clamp(1.5rem, 1.1rem + 2.2vw, 2.5rem); }
+
+        .service-card {
+            position: relative;
+            overflow: hidden;
+            background: #0C0E14;
+            transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-3px);
+        }
+        .service-card-cyan {
+            background: radial-gradient(120% 80% at 0% 0%, rgba(34, 211, 238, 0.13) 0%, rgba(12, 14, 20, 0.98) 58%);
+            border: 1px solid rgba(34, 211, 238, 0.35);
+        }
+        .service-card-cyan:hover {
+            border-color: rgba(103, 232, 249, 0.75);
+            box-shadow: 0 16px 38px -14px rgba(34, 211, 238, 0.3);
+        }
+        .service-card-green {
+            background: radial-gradient(120% 80% at 0% 0%, rgba(0, 255, 102, 0.11) 0%, rgba(12, 14, 20, 0.98) 58%);
+            border: 1px solid rgba(0, 255, 102, 0.3);
+        }
+        .service-card-green:hover {
+            border-color: rgba(0, 255, 102, 0.7);
+            box-shadow: 0 16px 38px -14px rgba(0, 255, 102, 0.26);
+        }
+        .service-card-orange {
+            background: radial-gradient(120% 80% at 0% 0%, rgba(255, 102, 0, 0.13) 0%, rgba(12, 14, 20, 0.98) 58%);
+            border: 1px solid rgba(255, 102, 0, 0.35);
+        }
+        .service-card-orange:hover {
+            border-color: rgba(255, 133, 51, 0.78);
+            box-shadow: 0 16px 38px -14px rgba(255, 102, 0, 0.3);
+        }
 
         :where(button, input, [role="tab"], nav button) {
             min-block-size: var(--target-size);
@@ -232,8 +266,8 @@
     <!-- ===================================================== -->
     <main id="store-view" class="flex-grow max-w-5xl w-full mx-auto px-3 sm:px-6 pt-3 sm:pt-6 pb-16 space-y-12 sm:space-y-16">
 
-        <!-- TOPO PADRÃO ULTRA-LIMPO: IMAGEM DO COMBO + 1 ÚNICO BOTÃO -->
-        <section id="combo-top-hero" class="max-w-3xl mx-auto space-y-4 sm:space-y-5">
+        <!-- TOPO PADRÃO ULTRA-LIMPO: IMAGEM DO COMBO + MINI COPY + 1 ÚNICO BOTÃO -->
+        <section id="combo-top-hero" class="max-w-3xl mx-auto space-y-3.5 sm:space-y-4">
             <button type="button" onclick="openComboPage()" aria-label="Abrir página completa do Combo Tech House 3 em 1" class="block w-full rounded-2xl overflow-hidden border border-amber-500/35 shadow-2xl shadow-black/85 group bg-[#080A0F] cursor-pointer text-left">
                 <img
                     src="assets/img/combo-tech-house-3em1.jpg"
@@ -252,7 +286,16 @@
                 </div>
             </button>
 
-            <div class="flex justify-center">
+            <div class="max-w-xl mx-auto text-center space-y-1.5 px-1 pt-0.5">
+                <p class="hero-mini-title font-black text-white tracking-tight leading-snug">
+                    Travado no loop de 8 compassos? <span class="text-amber-300">Destrave bateria, melodia MIDI e 151 presets de pista de uma vez.</span>
+                </p>
+                <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                    Os 3 ativos oficiais completos com <strong class="text-amber-300 font-mono">24% OFF</strong> — toque abaixo para ouvir a demo real e ver tudo que vem dentro.
+                </p>
+            </div>
+
+            <div class="flex justify-center pt-0.5">
                 <button type="button" onclick="openComboPage()" class="btn-primary w-full sm:w-auto sm:min-w-[340px] min-h-[54px] px-7 py-4 rounded-xl text-sm sm:text-base inline-flex items-center justify-center gap-2.5 cursor-pointer">
                     <span>VER TUDO QUE VEM NO COMBO</span>
                     <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
@@ -345,16 +388,35 @@
             </div>
         </section>
 
-        <!-- SERVIÇOS 1-A-1 (LIMPO E DIRETO) -->
-        <section id="servicos" class="space-y-6 scroll-mt-20 border-t border-white/[0.07] pt-12">
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-                <div>
-                    <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight">Serviços 1-a-1 com Warley Groovibe</h2>
-                    <p class="text-xs sm:text-sm text-zinc-400 mt-1">Direto no seu projeto, sob agenda controlada.</p>
+        <!-- SERVIÇOS 1-A-1 HIGH-TICKET COM WARLEY GROOVIBE -->
+        <section id="servicos" class="space-y-6 scroll-mt-16 border-t border-white/[0.07] pt-12">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div class="space-y-2 max-w-2xl">
+                    <span class="inline-flex items-center gap-2 text-[10px] sm:text-[11px] font-mono uppercase tracking-widest text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 px-3 py-1 rounded-full">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#00FF66]" aria-hidden="true"></span>
+                        Atendimento Direto · Agenda Controlada
+                    </span>
+                    <h2 class="text-xl sm:text-3xl font-black text-white tracking-tight leading-tight">
+                        Serviços 1-a-1 com <span class="text-amber-300">Warley Groovibe</span>
+                    </h2>
+                    <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                        Quer resultado sob medida na sua música? Acompanhamento ao vivo na sua DAW, engenharia de mix/master de pista ou produção completa com sigilo total.
+                    </p>
                 </div>
             </div>
 
-            <div id="services-container" class="grid grid-cols-1 md:grid-cols-3 gap-5"></div>
+            <div id="services-container" class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5"></div>
+
+            <div class="rounded-2xl border border-white/10 bg-[#0C0E14] px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="space-y-0.5">
+                    <p class="text-xs sm:text-sm font-bold text-white">Em dúvida sobre qual serviço faz mais sentido pro seu projeto atual?</p>
+                    <p class="text-xs text-zinc-400">Me mande o link ou prévia da sua track e eu te indico o caminho mais rápido.</p>
+                </div>
+                <a id="services-general-wa" href="#" target="_blank" rel="noopener noreferrer" class="btn-whatsapp min-h-[44px] px-5 py-2.5 rounded-xl text-xs inline-flex items-center justify-center gap-2 shrink-0">
+                    <i class="fa-brands fa-whatsapp text-sm" aria-hidden="true"></i>
+                    <span>FALAR COM WARLEY</span>
+                </a>
+            </div>
         </section>
 
     </main>
@@ -1017,31 +1079,70 @@
             {
                 id: "mentoria",
                 viewId: "mentoria-view",
+                cardClass: "service-card-cyan",
+                icon: "fa-solid fa-sliders",
+                iconBg: "bg-cyan-400/15 border-cyan-400/40 text-cyan-300",
+                badge: "MAIS PROCURADO",
+                badgeClass: "bg-cyan-400/15 text-cyan-200 border-cyan-400/35",
                 color: "text-cyan-300",
+                btnClass: "border-cyan-400/40 bg-cyan-400/12 text-cyan-200 group-hover:bg-cyan-400 group-hover:text-slate-950",
+                ctaLabel: "Ver detalhes e agendar",
                 tag: "~2h30 ao vivo · Meet ou Teams",
                 title: "Mentoria 1-a-1",
+                priceLabel: "Sessão completa",
                 price: "R$ 400",
-                desc: "Abrimos o seu projeto ao vivo para destravar groove, low-end, arranjo e mix.",
+                desc: "Abrimos o seu projeto ao vivo para destravar groove, low-end, arranjo e decisões reais de mix.",
+                bullets: [
+                    "Diagnóstico prático direto na sua sessão",
+                    "Ajuste de kick, sub-grave, timbres e estrutura",
+                    "Plano claro para finalizar suas próximas tracks"
+                ],
                 contactMessage: "Fala Warley Groovibe! Tenho interesse na Mentoria 1 a 1 (~2h30 no Google Meet / Teams) a partir de R$ 400. Quais horários você tem disponíveis?"
             },
             {
                 id: "mixmaster",
                 viewId: "mixmaster-view",
+                cardClass: "service-card-green",
+                icon: "fa-solid fa-wave-square",
+                iconBg: "bg-[#00FF66]/15 border-[#00FF66]/40 text-[#00FF66]",
+                badge: "PADRÃO CLUB",
+                badgeClass: "bg-[#00FF66]/12 text-emerald-200 border-[#00FF66]/35",
                 color: "text-[#00FF66]",
+                btnClass: "border-[#00FF66]/40 bg-[#00FF66]/12 text-emerald-200 group-hover:bg-[#00FF66] group-hover:text-slate-950",
+                ctaLabel: "Ver detalhes e orçar",
                 tag: "Entrega em até 4 dias · 2–3 revisões",
-                title: "Mix & Master",
+                title: "Mix & Master de Pista",
+                priceLabel: "Investimento",
                 price: "A partir de R$ 300",
-                desc: "Sua track equilibrada no sub-grave e pronta para competir na pista.",
+                desc: "Sua track batendo firme no sound system, com grave alinhado e master competitiva para lançamento.",
+                bullets: [
+                    "Equilíbrio cirúrgico entre kick e sub-bass",
+                    "Master pronta para Spotify, Beatport e pista",
+                    "2 a 3 rodadas de revisão inclusas"
+                ],
                 contactMessage: "Fala Warley Groovibe! Quero fazer um orçamento de Mixagem e Masterização (a partir de R$ 300, entrega em até 4 dias) para uma track minha."
             },
             {
                 id: "ghost",
                 viewId: "ghost-view",
+                cardClass: "service-card-orange",
+                icon: "fa-solid fa-compact-disc",
+                iconBg: "bg-[#FF6600]/15 border-[#FF6600]/40 text-[#FF6600]",
+                badge: "100% SIGILO",
+                badgeClass: "bg-[#FF6600]/15 text-orange-200 border-[#FF6600]/35",
                 color: "text-[#FF6600]",
-                tag: "Entrega em até 8 dias · Sigilo total",
+                btnClass: "border-[#FF6600]/45 bg-[#FF6600]/14 text-orange-200 group-hover:bg-[#FF6600] group-hover:text-slate-950",
+                ctaLabel: "Alinhar briefing",
+                tag: "Entrega em até 8 dias · Direitos seus",
                 title: "Ghost Producer",
+                priceLabel: "Produção exclusiva",
                 price: "A partir de R$ 600",
-                desc: "Faixa exclusiva do zero sob medida para o seu projeto artístico.",
+                desc: "Faixa inédita produzida do zero nas suas referências de Tech House, House ou Deep Tech.",
+                bullets: [
+                    "Produção completa sob medida pro seu estilo",
+                    "Entrega de Master, Premaster e Stems WAV",
+                    "Sigilo absoluto + 2 a 3 revisões inclusas"
+                ],
                 contactMessage: "Fala Warley Groovibe! Tenho interesse no serviço de Ghost Producer (a partir de R$ 600, entrega em até 8 dias) e quero alinhar um briefing."
             }
         ];
@@ -1060,6 +1161,10 @@
                 const el = document.getElementById(`${s.id}-cta-top`);
                 if (el) el.href = getWhatsAppUrl(s.contactMessage);
             });
+            const generalWa = document.getElementById('services-general-wa');
+            if (generalWa) {
+                generalWa.href = getWhatsAppUrl("Fala Warley Groovibe! Vim pela Vitrine do Studio Groove e quero saber qual serviço 1-a-1 (Mentoria, Mix/Master ou Ghost) faz mais sentido pro meu projeto atual.");
+            }
         }
 
         function hideAllViews() {
@@ -1427,19 +1532,50 @@
 
         function renderServices() {
             const container = document.getElementById('services-container');
-            container.innerHTML = services.map(s => `
-                <article onclick="openServicePage('${s.id}')" class="card-clean rounded-2xl p-5 flex flex-col justify-between gap-5 cursor-pointer group">
-                    <div class="space-y-2">
-                        <span class="text-[10px] font-mono uppercase tracking-wider text-zinc-500 block">${s.tag}</span>
-                        <h3 class="text-lg font-extrabold text-white">${s.title}</h3>
-                        <p class="text-xs text-zinc-400 leading-relaxed">${s.desc}</p>
-                    </div>
-                    <div class="pt-3 border-t border-white/[0.07] flex items-center justify-between">
-                        <span class="text-sm font-mono font-black ${s.color}">${s.price}</span>
-                        <span class="text-[11px] font-mono text-zinc-400 group-hover:text-white transition-colors">Abrir →</span>
-                    </div>
-                </article>
-            `).join('');
+            container.innerHTML = services.map(s => {
+                const bulletsHtml = (s.bullets || []).map(b => `
+                    <li class="flex items-start gap-2 text-xs text-zinc-200/90">
+                        <i class="fa-solid fa-check ${s.color} mt-0.5 text-[10px] shrink-0" aria-hidden="true"></i>
+                        <span>${b}</span>
+                    </li>
+                `).join('');
+
+                return `
+                    <article onclick="openServicePage('${s.id}')" class="service-card ${s.cardClass} rounded-2xl p-5 sm:p-6 flex flex-col justify-between gap-5 cursor-pointer group">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="w-10 h-10 rounded-xl border ${s.iconBg} flex items-center justify-center shrink-0">
+                                    <i class="${s.icon} text-sm" aria-hidden="true"></i>
+                                </span>
+                                <span class="text-[10px] font-mono font-bold uppercase tracking-wider px-2.5 py-1 rounded-full border ${s.badgeClass}">
+                                    ${s.badge}
+                                </span>
+                            </div>
+
+                            <div class="space-y-1.5">
+                                <span class="text-[10px] font-mono uppercase tracking-wider text-zinc-400 block">${s.tag}</span>
+                                <h3 class="text-lg sm:text-xl font-black text-white leading-snug">${s.title}</h3>
+                                <p class="text-xs sm:text-[13px] text-zinc-300 leading-relaxed">${s.desc}</p>
+                            </div>
+
+                            <ul class="space-y-2 pt-3 border-t border-white/[0.08]">
+                                ${bulletsHtml}
+                            </ul>
+                        </div>
+
+                        <div class="space-y-3.5 pt-3 border-t border-white/[0.08]">
+                            <div class="flex items-baseline justify-between gap-2 font-mono">
+                                <span class="text-[10px] uppercase tracking-wider text-zinc-400">${s.priceLabel}</span>
+                                <span class="text-base sm:text-lg font-black ${s.color}">${s.price}</span>
+                            </div>
+                            <div class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border text-xs font-extrabold inline-flex items-center justify-center gap-2 transition-colors ${s.btnClass}">
+                                <span>${s.ctaLabel}</span>
+                                <i class="fa-solid fa-arrow-right text-[10px]" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
         }
 
         function openModal(productId) {
